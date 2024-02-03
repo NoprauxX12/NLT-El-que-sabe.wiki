@@ -6,9 +6,9 @@ A weekly space in a short team meeting to answer individually:
 ># W1 - 1.02.2024
 >> ### Juan Sebastián Lizcano
 >> * #### What did you do the last week?
->> I created the git-hub repository, organized the repository in it's first organization and searched for schemas for the first moc-up. 
+>> I created the git-hub repository, organized the repository in it's first organization and searched for schemas for the first mock-up. 
 >> * #### What are you going to do this week?
->> I will finish with the group the moc-up schema and finish the requirements for the application.
+>> I will finish with the group the mock-up schema and finish the requirements for the application.
 >> * #### Did you encounter any obstacles along the way?
 >> We firstly had problems with the requirements but with help from the teacher and Juan José we could use the specifications for the requirements.
 
