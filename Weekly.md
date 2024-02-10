@@ -14,11 +14,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> ### Santiago Acevedo
 >> * #### What did you do the last week?
->> ...
+>> ... i have wiretten 12 requeriments of the system and i have helped with muckups design.
 >> * #### What are you going to do this week?
->> ...
+>> ... this week i'm gonna do the domain model and end with the last requeriments.
 >> * #### Did you encounter any obstacles along the way?
->> ...
+>> ... no one.
 
 >> ### Juan José Restrepo Higuita
 >> * #### What did you do the last week?
