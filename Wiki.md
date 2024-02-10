@@ -11,3 +11,5 @@
 >> ## 3.4 Performance requeriments
 >> ## 3.5 Logical database requeriments
 >> ## 3.6 Design constraints
+> # 4. Video
+> # 5. Project Management
