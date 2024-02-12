@@ -22,7 +22,7 @@
 
 >>> ### Output Requirements:
 - if the user clicks into a freelancer’s hiring offer then myS&S shall open that freelancer’s profile.
--The system should have a section in the freelancer profiles where users can review previous work done by them.
+- if the user is cheking a freelancer's profile then myS&S should provithe the user with the ability to see a section where users can review previous work done by the freelancer.
 - After the user opens the website myS&S shall show a screen with the freelancers, or work offers which are near him/her.
 - when a user gets a new message myS&S shall send an email to  the user with a notification of that, and show a notification about it to the website.
 - If one user has hired a freelancer then myS&S should provide the user with the ability to leave a comment and rate the freelancer’s job.
