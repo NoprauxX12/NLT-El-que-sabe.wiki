@@ -7,7 +7,7 @@
 > # Week 2
 
 >> ## Domain Model
-![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/44221608-af24-4373-b720-6efaf4551498)
+![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/1d135bb9-969d-44ad-9720-8cfa0d3fade9)
 >> ## Requeriments
 >>> ### Input Requirements:
 - The system shall have a user registration process through which new users can sign up on the platform, with two main types: freelancer or consumer.
