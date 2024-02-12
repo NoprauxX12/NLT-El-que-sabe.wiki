@@ -10,13 +10,13 @@
 ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/1d135bb9-969d-44ad-9720-8cfa0d3fade9)
 >> ## Requeriments
 >>> ### Input Requirements:
-- The system shall have a user registration process through which new users can sign up on the platform, with two main types: freelancer or consumer.
-- If the user wants to edit his/her profile then myS&S should provide them the ability to edit some features like description, cell phone etc.
-- myS&S should include a ranking system for clients to rate the performance of freelancers.
-- The system shall have a chat button through which users can use to contact freelancers.
-- If the user wants to sign in, then the system shall ask between freelancer and client user.
-- myS&S could have a section to provide to the user with the ability to post work offers to the freelancers into the platform.
-- if the user is logging in the website then myS&S shall ask him/her if es agree with our terms and conditions.  
+- The system shall provide the user the ability to register (sign up) on the system by ID, full name, email, password, telphone(s), adress, residence town and departament, and type (freelancer or consumer).
+- If the user wants to edit his/her profile then myS&S should provide them with the ability to edit some features like description, cell phone etc.
+- if the user has hired a frelancer then myS&S should provide the user with the ability to make a rating of the performance of his/her work.
+- If the user is interested in hire a freelancer then myS&S shall provide the user with the ability to  contact freelancers through a chat button.
+- If a user wants to sign in, then the system shall ask between freelancer or customer user to sort out in our database his/her data.
+- if the user have a work to do and he wants to apone a con a call to hire staff then myS&S could provide the user with the ability post work offers to the freelancers into the web application.
+- If the user is logging into the website then myS&S shall ask him/her if he/she agrees our terms and conditions.  
 - If the user is logging in the website as a freelancer then myS&S shall ask him which are his/her areas of technical knowledge to give us information to - position him/her into our search engine.
 - if the user is logging in as a customer then myS&S could ask him/her what kind or services is looking for to provide us information to connect with the kind of professionals that he/she is looking for.
 
