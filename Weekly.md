@@ -47,8 +47,8 @@ A weekly space in a short team meeting to answer individually:
 
 >> Juan José Restrepo Higuita
 >> * What did you do the last week?
->> I corrected the initial redaction of the product vision and added elements to the Product Vision Board.
+>> ...
 >> * What are you going to do this week?
->> I am going to review some technical skills that I need for the development.
+>> ...
 >> * Did you encounter any obstacles along the way?
->> No so far.
+>> ...
