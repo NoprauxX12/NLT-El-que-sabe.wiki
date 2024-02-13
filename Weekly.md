@@ -3,7 +3,7 @@ A weekly space in a short team meeting to answer individually:
 * What are you going to do this week?
 * Did you encounter any obstacles along the way?
 
-># W1 - 1.02.2024
+># W1 - 3.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> I created the git-hub repository, organized the repository in it's first organization and searched for schemas for the first mock-up. 
