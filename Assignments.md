@@ -9,7 +9,7 @@
 > # Week 2
 
 >> ## Domain Model
-![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/1d135bb9-969d-44ad-9720-8cfa0d3fade9)
+>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/1d135bb9-969d-44ad-9720-8cfa0d3fade9)
 
 >> ## Requirements
 | # | Type | Requirement |
