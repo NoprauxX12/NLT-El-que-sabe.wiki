@@ -31,11 +31,11 @@ A weekly space in a short team meeting to answer individually:
 ># W2 - 10.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> ...
+>>> I searched for different templates from Bootstrap for making the design for our application.
 >> * **What are you going to do this week?**
->>> ...
+>>> I will continue searching for templates and studying CSS and React for making the design for the application.
 >> * **Did you encounter any obstacles along the way?**
->>> ...
+>>> I had problems entering to the templates from Bootstrap and with some resources from CSS, but now I am capable of other things that I could'nt before.
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
