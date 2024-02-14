@@ -1,6 +1,8 @@
 > # Week 1
+
 >> ## Product Vision Board
 >>![myS S - Product Vision Board](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/e2f92607-9a6a-4970-84bd-fc174672fe4f)
+
 >> ## MOSCOW
 >>![myS S - MOSCOW](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/56432c31-bd4a-4747-80ff-ffb5638ef02d)
 
@@ -8,27 +10,32 @@
 
 >> ## Domain Model
 ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/1d135bb9-969d-44ad-9720-8cfa0d3fade9)
->> ## Requeriments
->>> ### Input Requirements:
-- The system shall provide the user the ability to register (sign up) on the system by ID, full name, email, password, telphone(s), adress, residence town and departament, and type (freelancer or consumer).
-- If the user wants to edit his/her profile then myS&S should provide them with the ability to edit some features like description, cell phone etc.
-- if the user has hired a frelancer then myS&S should provide the user with the ability to make a rating of the performance of his/her work.
-- If the user is interested in hire a freelancer then myS&S shall provide the user with the ability to  contact freelancers through a chat button.
-- If a user wants to sign in, then the system shall ask between freelancer or customer user to sort out in our database his/her data.
-- if the user have a work to do and he wants to apone a con a call to hire staff then myS&S could provide the user with the ability post work offers to the freelancers into the web application.
-- If the user is logging into the website then myS&S shall ask him/her if he/she agrees our terms and conditions.  
-- If the user is logging in the website as a freelancer then myS&S shall ask him which are his/her areas of technical knowledge to give us information to - position him/her into our search engine.
-- if the user is logging in as a customer then myS&S could ask him/her what kind or services is looking for to provide us information to connect with the kind of professionals that he/she is looking for.
 
->>> ### Output Requirements:
-- if the user clicks into a freelancer’s hiring offer then myS&S shall open that freelancer’s profile.
-- if the user is cheking a freelancer's profile then myS&S should provithe the user with the ability to see a section where users can review previous work done by the freelancer.
-- After the user opens the website myS&S shall show a screen with the freelancers, or work offers which are near him/her.
-- when a user gets a new message myS&S shall send an email to  the user with a notification of that, and show a notification about it to the website.
-- If one user has hired a freelancer then myS&S should provide the user with the ability to leave a comment and rate the freelancer’s job.
->>> ### Processing Requirements:
-- after the user has signed up into myS&S the system shall create a profile for the user.
-- If the user is a freelancer then myS&S shall enable a button or option called “wallet” where he/she will be able to see how much money he has generated every month.
+>> ## Requirements
+| # | Requirement | Description |
+|---|-------------|-------------|
+| **Input requirements:** | | |
+| IFR1 | The system shall provide the user with the ability to sign up on the app as a freelancer by name, e-mail, cellphone number, password, birth date, profession or occupation that tells the services that wants to offer, academic information, description and a profile photo, if and only if, accepts terms and conditions. |
+| IFR2 | The system shall provide the user with the ability to sign up on the system as a client by name, e-mail, cellphone number, password, birth date, main services that would like to take in the app, address, and a profile photo, if and only if, accepts terms and conditions. |
+| IFR3 | After a user signs up, the system shall provide them with the ability to log in by e-mail and password. |
+| IFR4 | After the OFR5 is completed, the system shall provide the user of type client with the ability to write in the search bar the services that they need or the professions according to the problems they have. |
+| **Processing requirements:** | | |
+| PFR1 | If the user wants to submit their information collected in the PFR1 or PFR2, then the system should validate whether the terms and conditions were accepted or not. |
+| PFR2 | After a user tries to log in, the system should validate the existence of the e-mail in the database. |
+| PFR3 | If the validation of the PFR2 is true, then the system should validate in the database whether the password is correct or not. |
+| PFR4 | If both PFR2 and PFR3 validations were true, then the system should load the home page based on the type of user that has logged in (freelancer or client). |
+| PFR5 | After a client writes in the search bar of the IFR4, the system shall look up for matches of freelancers in the database that have that profession or that offer those services. |
+| PFR6 | During the system search in the PFR5, the system should organize the results in order of ranking points. |
+| **Output requirements:** | | |
+| OFR1 | If the validation of the PFR1 is false, then the system should show on screen a reminder for the user to read and accept the terms and conditions if they want to sign up on the app. |
+| OFR2 | If the validation of the PFR1 is true, then the system should show on screen a message saying that the registration was successful. |
+| OFR3 | If the validation of the PFR2 is false, then the system should show on screen a message saying that the user does not exist. |
+| OFR4 | If the validation of the PFR3 is false, then the system should show on screen a message saying that the password is incorrect. |
+| OFR5 | After the PFR4 loading was completed, the system shall show on screen the home page based on the type of user that has logged in (freelancer or client). |
+| OFR6 | After the search in the PFR6, the system shall show on screen a list, from top to bottom, of all the results. |
+| **Persistence requirements:** | | |
+| PFR1 | After a freelancer signs up, the system should save into the database the information collected in the IFR1, if and only if, the validation of the PFR1 is true. |
+| PFR2 | After a client signs up, the system should save into the database the information collected in the IFR2, if and only if, the validation of the PFR1 is true. |
 
 
 
