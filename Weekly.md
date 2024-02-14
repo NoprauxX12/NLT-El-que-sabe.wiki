@@ -39,11 +39,12 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> ...
+
+>>> i have written the last requeriments, and i have created the domain model, and i have been learnig jaavscript for start to develop the web application.
 >> * **What are you going to do this week?**
->>> ...
+>>> this week i'm gonna desing the database with a MER, and implemet it on mysql.
 >> * **Did you encounter any obstacles along the way?**
->>> ...
+>>> i don't thisnk so.
 
 >> Juan José Restrepo Higuita
 >> * **What did you do the last week?**
