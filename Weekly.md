@@ -48,8 +48,8 @@ A weekly space in a short team meeting to answer individually:
 
 >> Juan José Restrepo Higuita
 >> * **What did you do the last week?**
->>> I made some corrections on the requirements and the product vision board based on the suggestions that the teacher gave us. Also, I did some research about how to make the introduction for the derivable 1.
+>>> I made some corrections on the requirements and the product vision board based on the suggestions that the teacher gave us. Also, I did some research about how to make the introduction for the deliverable 1.
 >> * **What are you going to do this week?**
 >>> I am going to start writting the introduction.
 >> * **Did you encounter any obstacles along the way?**
->>> I do not understand very well the difference between some sub points of the introduction section in the derivable 1.
+>>> I do not understand very well the difference between some sub points of the introduction section in the deliverable 1.
