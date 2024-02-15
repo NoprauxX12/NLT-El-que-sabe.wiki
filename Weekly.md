@@ -35,21 +35,21 @@ A weekly space in a short team meeting to answer individually:
 >> * **What are you going to do this week?**
 >>> I will continue searching for templates and studying CSS and React for making the design for the application.
 >> * **Did you encounter any obstacles along the way?**
->>> I had problems entering to the templates from Bootstrap and with some resources from CSS, but now I am capable of other things that I could'nt before.
+>>> I had problems entering to the templates from Bootstrap and with some resources from CSS, but now I am capable of other things that I couldn't before.
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
 
->>> i have written the last requeriments, and i have created the domain model, and i have been learnig jaavscript for start to develop the web application.
+>>> i have written the last requeriments, and i have created the domain model, and i have been learning jaavscript to begin developing the web application.
 >> * **What are you going to do this week?**
->>> this week i'm gonna desing the database with a MER, and implemet it on mysql.
+>>> this week i'm gonna desing the database with a MER, and implemet it on mySQL.
 >> * **Did you encounter any obstacles along the way?**
->>> i don't thisnk so.
+>>> I don't think so.
 
 >> Juan José Restrepo Higuita
 >> * **What did you do the last week?**
->>> ...
+>>> I made some corrections on the requirements and the product vision board based on the suggestions that the teacher gave us. Also, I did some research about how to make the introduction for the derivable 1.
 >> * **What are you going to do this week?**
->>> ...
+>>> I am going to start writting the introduction.
 >> * **Did you encounter any obstacles along the way?**
->>> ...
+>>> I do not understand very well the difference between some sub points of the introduction section in the derivable 1.
