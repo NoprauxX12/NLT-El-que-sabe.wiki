@@ -53,3 +53,31 @@ A weekly space in a short team meeting to answer individually:
 >>> I am going to start writting the introduction.
 >> * **Did you encounter any obstacles along the way?**
 >>> I do not understand very well the difference between some sub points of the introduction section in the deliverable 1.
+
+>#W3-17.02.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>>
+>> * **What are you going to do this week?**
+>>>
+>>* **Did you encounter any obstacles along the way?**
+>>>
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>>
+>> * **What are you going to do this week?**
+>>>
+>>* **Did you encounter any obstacles along the way?**
+>>>
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>>
+>> * **What are you going to do this week?**
+>>>
+>>* **Did you encounter any obstacles along the way?**
+>>>
+
+
+
