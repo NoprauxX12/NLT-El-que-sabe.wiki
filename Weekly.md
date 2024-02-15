@@ -54,7 +54,7 @@ A weekly space in a short team meeting to answer individually:
 >> * **Did you encounter any obstacles along the way?**
 >>> I do not understand very well the difference between some sub points of the introduction section in the deliverable 1.
 
->#W3-17.02.2024
+># W3 - 17.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>>
