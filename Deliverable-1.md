@@ -64,7 +64,8 @@
 >> - **RDB-3** the client entity shall be related with the freelacer entity with a relation called view with a cardinality of n:m.
 >> - **RDB-4** the client entity shall be related with the contract_offer entity with a relation with a cardinality of 1:m.
 >> - **RDB-5** the client entity shall be related with the freelacer entity with a relation called message with a cardinality of n:m.
->> -**MER :**
+>> - **RDB-6** the database shall be normalized on second normal form.
+>> - **MER :**
 ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/0f68e50c-1969-4865-bd0c-0e3fdcfb0487)
 
 >> ## 3.6 Design constraints
