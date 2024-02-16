@@ -48,7 +48,7 @@
 | PEFR6| Persistence  | After a client edits their information in the IFR9, the system shall update it in the database.                                                                                                                                                        |
 >> ## 3.3 Usability requeriments
 >> - **RNF-1** The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements.
->> - **RNF-2 ** The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes.
+>> - **RNF-2** The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes.
 >> - **RNF-3** Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users.
 >> - **RNF-4** User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information.
 
