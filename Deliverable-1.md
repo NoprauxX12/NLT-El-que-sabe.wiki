@@ -37,10 +37,7 @@
 
 >> ## 3.3 Usability requeriments
 - The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements.
-- Modular and loosely-coupled architecture should be adopted to allow for easier maintenance and future upgrades without disrupting the entire system.
-- Code versioning and revision control systems should be utilized to track changes to the source code and facilitate collaboration among development team members.
 - The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes.
-- The system should be accessible to users with disabilities, complying with relevant accessibility standards (e.g., WCAG) to ensure equal access for all users.
 - Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users.
 - User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information.
 
@@ -51,6 +48,7 @@
 - The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base.
 
 >> ## 3.5 Logical database requeriments
+>>>- cosa
 >> ## 3.6 Design constraints
 > # 4. Video
 > # 5. Project Management
