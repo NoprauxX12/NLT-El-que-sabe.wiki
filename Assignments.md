@@ -52,5 +52,6 @@
 > # Week 4
 
 >> ## High-Level Design
->> 
+>> ![myS S - High Level Design](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/e5321fdf-4695-4b25-b62b-df744beefd84)
+
 
