@@ -36,16 +36,16 @@
 >> - After specific interactions (e.g., clicking on a profile), the system shall display the profile page with all relevant information based on the user type (freelancer or client).
 
 >> ## 3.3 Usability requeriments
->> - The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements.
->> - The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes.
->> - Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users.
->> - User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information.
+>> - **RNF-1** The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements.
+>> - **RNF-2 ** The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes.
+>> - **RNF-3** Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users.
+>> - **RNF-4** User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information.
 
 >> ## 3.4 Performance requeriments
->> - Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations.
->> - The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations.
->> - Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second.
->> - The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base.
+>> - **RNF-5** Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations.
+>> - **RNF-6** The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations.
+>> - **RNF-7** Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second.
+>> - **RNF-8** The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base.
 
 >> ## 3.5 Logical database requeriments
 >> 
