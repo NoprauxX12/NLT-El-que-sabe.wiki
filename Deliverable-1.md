@@ -59,7 +59,11 @@
 >> - **RNF-8** The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base.
 
 >> ## 3.5 Logical database requeriments
->> 
+>> - **RDB-1** the database shall have 6 main entities: client, freelancer, contract offer and previous work.
+>> - **RDB-2** the client entity shall be related with the freelacer entity with a relation called contract with a cardinality of n:m.
+>> - **RDB-3** the client entity shall be related with the freelacer entity with a relation called view with a cardinality of n:m.
+>> - **RDB-4** the client entity shall be related with the contract_offer entity with a relation with a cardinality of 1:m.
+>> - **RDB-5** the client entity shall be related with the freelacer entity with a relation called message with a cardinality of n:m.
 >> ## 3.6 Design constraints
 > # 4. Video
 > # 5. Project Management
