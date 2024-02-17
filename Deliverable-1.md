@@ -31,8 +31,7 @@
 >># A description of the problems to be solved by the software
 >>* As said previously, is very important to simplify the connection between client and freelancer. The system is capable to provide all the required information (name, e-mail, cellphone number, password, birth date, profession, department, city, address and profile photo) from the freelancer and connecting with the requirements from the client. The system searchs for freelancers using their city and profession in the search-bar. Besides, using the ranking system that clients use after finishing the service from the freelancer. The most important difficulty is the design besides connecting all the back-front with all the services needed.
 
->># Special packaging instructions for code and media to meet security, export, initial loading or other requirements
->>* 
+
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
