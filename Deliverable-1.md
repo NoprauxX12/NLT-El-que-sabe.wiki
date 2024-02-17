@@ -16,13 +16,11 @@
 
 >> These are some examples more detailed for what is espected to receive from the INPUT and OUTPUT
 
->># Resultados de Análisis de Costos
->>*
->>*
-
 >># Encuestas de Usuario
->>*
->>*
+![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/fa903e81-54e1-429c-b651-6f5d90d39460)
+
+
+>># 
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
