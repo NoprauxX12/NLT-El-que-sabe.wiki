@@ -23,7 +23,8 @@
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3cceabb4-59d5-410a-93c6-6fddd0aec31a)
 
 >># Background or background information that may help SRS readers 
->>* 
+>>* The system is an intermediary for the informal services (plumbing, locksmith, stylist, etc) for helping these freelancers to get more oportunities. The idea is born because of the type of contact with the freelancers, generally the freelancers are contact by the voice to voice, so, for helping and simplifiying the comunication, this app is the best idea for them, simple and easily comunication between freelancer and client with ranking and work portfolio.
+
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
