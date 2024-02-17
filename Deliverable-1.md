@@ -17,7 +17,8 @@
 >> These are some examples more detailed for what is espected to receive from the INPUT and OUTPUT
 
 >># Encuestas de Usuario
-![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/fa903e81-54e1-429c-b651-6f5d90d39460)
+>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3f614248-43f9-4bef-90ba-8571ef4f501c)
+
 
 
 >># 
