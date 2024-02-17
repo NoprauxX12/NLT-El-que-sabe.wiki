@@ -8,11 +8,11 @@
 >>> ### 1.3.4 Limitations
 >> ## 1.4 Definitions
 > # 2. References
->>* Detailed Example of INPUT/OUTPUT:
->> INPUT: After the client/freelancer deliver all the information needed, the system will ask for accepting terms and conditions, if the client/freelancer do or do not accept the terms and conditions will have two validations, true or false.
->> OUTPUT: If the validation returns true, the client/freelancer will be redirected to the main page. Instead if the validation returns false, the system with remind the client/freelancer to read and confirm the terms and conditions, is very important for the page to agree this terms and conditions for procesing the data.
->> INPUT: After the client sign into the webside, he will be capable of using the search-bar for describing the type of job needed.
->> OUTPUT: After the search was made, the client will be able to see the search-bar with his search besides watching the different freelancers that offers the service the client searched. Also is very important to understand that the webside will remember the city and department from the client for giving detailed information from the freelancers in the area.
+>># Detailed Example of INPUT/OUTPUT:
+>>* INPUT: After the client/freelancer deliver all the information needed, the system will ask for accepting terms and conditions, if the client/freelancer do or do not accept the terms and conditions will have two validations, true or false.
+>>* OUTPUT: If the validation returns true, the client/freelancer will be redirected to the main page. Instead if the validation returns false, the system with remind the client/freelancer to read and confirm the terms and conditions, is very important for the page to agree this terms and conditions for procesing the data.
+>>* INPUT: After the client sign into the webside, he will be capable of using the search-bar for describing the type of job needed.
+>>* OUTPUT: After the search was made, the client will be able to see the search-bar with his search besides watching the different freelancers that offers the service the client searched. Also is very important to understand that the webside will remember the city and department from the client for giving detailed information from the freelancers in the area.
 >> INPUT: 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
