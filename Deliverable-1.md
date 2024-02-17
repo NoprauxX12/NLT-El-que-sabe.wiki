@@ -21,6 +21,8 @@
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/5b7eccf1-732c-4064-b237-acf1c4780fed)
 >>* Proportion of informally employed population by sex National total, 13 and 23 cities and A.M. and dispersed rural and populated centers October - December quarter (2022-2023)
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3cceabb4-59d5-410a-93c6-6fddd0aec31a)
+>> **APA reference**
+>>>* ciudades y A. M. y centros poblados y rural disperso Año enero-diciembre, 23. (s/f). Trimestre octubre - diciembre 2023. Gov.co. Recuperado el 17 de febrero de 2024, de https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-oct-dic2023.pdf
 
 >># Background or background information that may help SRS readers 
 >>* Today the informal employment rate at Colombia is at the 55,5%. Is very visible that the quantity of informal employers are more than the have of the total employment, so, this is why my S&S was born. The idea is to simplify the comunication between freelancers and clients, showing clients the habilities, work portfolio, department, city from each freelancer for connecting them efficiently with them.
