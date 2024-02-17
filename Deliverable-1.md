@@ -23,8 +23,13 @@
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3cceabb4-59d5-410a-93c6-6fddd0aec31a)
 
 >># Background or background information that may help SRS readers 
->>* The system is an intermediary for the informal services (plumbing, locksmith, stylist, etc) for helping these freelancers to get more oportunities. The idea is born because of the type of contact with the freelancers, generally the freelancers are contact by the voice to voice, so, for helping and simplifiying the comunication, this app is the best idea for them, simple and easily comunication between freelancer and client with ranking and work portfolio.
+>>* Today the informal employment rate at Colombia is at the 55,5%. Is very visible that the quantity of informal employers are more than the have of the total employment, so, this is why my S&S was born. The idea is to simplify the comunication between freelancers and clients, showing clients the habilities, work portfolio, department, city from each freelancer for connecting them efficiently with them.
 
+>># A description of the problems to be solved by the software
+>>* As said previously, is very important to simplify the connection between client and freelancer. The system is capable to provide all the required information (name, e-mail, cellphone number, password, birth date, profession, department, city, address and profile photo) from the freelancer and connecting with the requirements from the client. The system searchs for freelancers using their city and profession in the search-bar. Besides, using the ranking system that clients use after finishing the service from the freelancer. The most important difficulty is the design besides connecting all the back-front with all the services needed.
+
+>># Special packaging instructions for code and media to meet security, export, initial loading or other requirements
+>>* 
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
