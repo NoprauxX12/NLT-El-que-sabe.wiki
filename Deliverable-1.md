@@ -13,7 +13,8 @@
 >>* OUTPUT: If the validation returns true, the client/freelancer will be redirected to the main page. Instead if the validation returns false, the system with remind the client/freelancer to read and confirm the terms and conditions, is very important for the page to agree this terms and conditions for procesing the data.
 >>* INPUT: After the client sign into the webside, he will be capable of using the search-bar for describing the type of job needed.
 >>* OUTPUT: After the search was made, the client will be able to see the search-bar with his search besides watching the different freelancers that offers the service the client searched. Also is very important to understand that the webside will remember the city and department from the client for giving detailed information from the freelancers in the area.
->> INPUT: 
+
+>> These are some examples more detailed for what is espected to receive from the INPUT and OUTPUT
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
 >> ## 3.2 Functions
