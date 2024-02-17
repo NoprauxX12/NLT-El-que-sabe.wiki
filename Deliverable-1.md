@@ -22,9 +22,8 @@
 >>* Proportion of informally employed population by sex National total, 13 and 23 cities and A.M. and dispersed rural and populated centers October - December quarter (2022-2023)
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3cceabb4-59d5-410a-93c6-6fddd0aec31a)
 
-
-
->># 
+>># Background or background information that may help SRS readers 
+>>* 
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
