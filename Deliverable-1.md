@@ -20,7 +20,7 @@
 >>* Proportion of informally employed population National total, 13, 23 cities and A.M. and dispersed rural and populated centers Year January - December (2022-2023)
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/5b7eccf1-732c-4064-b237-acf1c4780fed)
 >>* Proportion of informally employed population by sex National total, 13 and 23 cities and A.M. and dispersed rural and populated centers October - December quarter (2022-2023)
->>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/38b4ab55-545e-4a10-aae6-c10984561e0d)
+>>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3cceabb4-59d5-410a-93c6-6fddd0aec31a)
 
 
 
