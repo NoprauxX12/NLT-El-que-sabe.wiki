@@ -9,33 +9,38 @@
 >>> ### 1.3.4 Limitations
 >> ## 1.4 Definitions
 > # 2. References
->># Detailed Example of INPUT/OUTPUT:
+>> **Example of INPUT/OUTPUT**
+
 >>* INPUT: After the client/freelancer deliver all the information needed, the system will ask for accepting terms and conditions, if the client/freelancer do or do not accept the terms and conditions will have two validations, true or false.
->>* OUTPUT: If the validation returns true, the client/freelancer will be redirected to the main page. Instead if the validation returns false, the system with remind the client/freelancer to read and confirm the terms and conditions, is very important for the page to agree this terms and conditions for procesing the data.
+>>* OUTPUT: If the validation returns true, the client/freelancer will be redirected to the main page. Instead, if the validation returns false, the system with remind the client/freelancer to read and confirm the terms and conditions, is very important for the page to agree this terms and conditions for procesing the data.
 >>* INPUT: After the client sign into the webside, he will be capable of using the search-bar for describing the type of job needed.
 >>* OUTPUT: After the search was made, the client will be able to see the search-bar with his search besides watching the different freelancers that offers the service the client searched. Also is very important to understand that the webside will remember the city and department from the client for giving detailed information from the freelancers in the area.
 
->> These are some examples more detailed for what is espected to receive from the INPUT and OUTPUT
+>> These are some examples more detailed for what is expected to receive from the INPUT and OUTPUT
 
->># User Surveys
+>> **User Surveys**
 
->>* Proportion of informally employed population National total, 13, 23 cities and A.M. and dispersed rural and populated centers Year January - December (2022-2023)
+>>> * Proportion of informally employed population National total, 13, 23 cities and A.M. and dispersed rural and populated centers Year January - December (2022-2023)
+
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/5b7eccf1-732c-4064-b237-acf1c4780fed)
->>* Proportion of informally employed population by sex National total, 13 and 23 cities and A.M. and dispersed rural and populated centers October - December quarter (2022-2023)
+
+>>> * Proportion of informally employed population by sex National total, 13 and 23 cities and A.M. and dispersed rural and populated centers October - December quarter (2022-2023)
+
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3cceabb4-59d5-410a-93c6-6fddd0aec31a)
->> **APA reference**
->>>* ciudades y A. M. y centros poblados y rural disperso Año enero-diciembre, 23. (s/f). Trimestre octubre - diciembre 2023. Gov.co. Recuperado el 17 de febrero de 2024, de https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-oct-dic2023.pdf
 
->># Background or background information that may help SRS readers 
->>* Today the informal employment rate at Colombia is at the 55,5%. Is very visible that the quantity of informal employers are more than the have of the total employment, so, this is why my S&S was born. The idea is to simplify the comunication between freelancers and clients, showing clients the habilities, work portfolio, department, city from each freelancer for connecting them efficiently with them.
+>>> **ref:** ciudades y A. M. y centros poblados y rural disperso Año enero-diciembre, 23. (s/f). Trimestre octubre - diciembre 2023. Gov.co. Retrieved on February 17 of 2024, from https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-oct-dic2023.pdf
 
->># A description of the problems to be solved by the software
->>* As said previously, is very important to simplify the connection between client and freelancer. The system is capable to provide all the required information (name, e-mail, cellphone number, password, birth date, profession, department, city, address and profile photo) from the freelancer and connecting with the requirements from the client. The system searchs for freelancers using their city and profession in the search-bar. Besides, using the ranking system that clients use after finishing the service from the freelancer. The most important difficulty is the design besides connecting all the back-front with all the services needed.
+>> **Background of the problem** 
+>>> Today the informal employment rate at Colombia is at the 55,5%. Is very visible that the quantity of informal employers are more than the have of the total employment, so, this is why my S&S was born. The idea is to simplify the comunication between freelancers and clients, showing clients the habilities, work portfolio, department, city from each freelancer for connecting them efficiently.
+
+>># **The software solution**
+>>> As said previously, is very important to simplify the connection between client and freelancer. In that sense, the system is capable to provide all the required information (name, e-mail, cellphone number, password, birth date, profession, department, city, address and profile photo) from the freelancer and connecting with the requirements from the client. The system looks up for freelancers using their city and profession in the search-bar. In addition, it uses the ranking system that clients are meant to fulfill after the freelancer service is done. The most important difficulty is the design, besides connecting all the back-front with all the services needed.
 
 
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
+>> 
 >> ## 3.2 Functions
 | #    | Type         | Requirement                                                                                                                                                                                                                                                |
 | ---- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -73,27 +78,36 @@
  | PEFR5| Persistence  | After a freelancer edits their information in the IFR8, the system shall update it in the database.                                                                                                                                                     |
  | PEFR6| Persistence  | After a client edits their information in the IFR9, the system shall update it in the database.                                                                                                                                                        |
 >> ## 3.3 Usability requeriments
->> - **RNF-1** The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements.
->> - **RNF-2** The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes.
->> - **RNF-3** Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users.
->> - **RNF-4** User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information.
+| #   | Type       | Requirement                                                                                                               |
+| --- | ---------- | -------------------------------------------------------------------------------------------------------------------------- |
+| RNF-1 | Usability | The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements. |
+| RNF-2 | Usability | The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes. |
+| RNF-3 | Usability | Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users. |
+| RNF-4 | Usability | User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information. |
+
 
 >> ## 3.4 Performance requeriments
->> - **RNF-5** Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations.
->> - **RNF-6** The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations.
->> - **RNF-7** Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second.
->> - **RNF-8** The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base.
+| #   | Type         | Requirement                                                                                                                |
+| --- | ------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| RNF-5 | Performance | Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations. |
+| RNF-6 | Performance | The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations. |
+| RNF-7 | Performance | Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second. |
+| RNF-8 | Performance | The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base. |
+
 
 >> ## 3.5 Logical database requeriments
->> - **RDB-1** the database shall have 4 main entities: client, freelancer, contract offer and previous work.
->> - **RDB-2** the client entity shall be related with the freelacer entity with a relation called contract with a cardinality of n:m.
->> - **RDB-3** the client entity shall be related with the freelacer entity with a relation called view with a cardinality of n:m.
->> - **RDB-4** the client entity shall be related with the contract_offer entity with a relation with a cardinality of 1:m.
->> - **RDB-5** the client entity shall be related with the freelacer entity with a relation called message with a cardinality of n:m.
->> - **RDB-6** the database shall be normalized on second normal form to delete the ambiguity.
->> - **MER :**
-![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/0f68e50c-1969-4865-bd0c-0e3fdcfb0487)
+| #   | Type               | Requirement                                                                                                                    |
+| --- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| RDB-1 | Logical database  | The database shall have 4 main entities: client, freelancer, contract offer, and previous work.                                |
+| RDB-2 | Logical database  | The client entity shall be related to the freelancer entity with a relation called contract with a cardinality of n:m.         |
+| RDB-3 | Logical database  | The client entity shall be related to the freelancer entity with a relation called view with a cardinality of n:m.             |
+| RDB-4 | Logical database  | The client entity shall be related to the contract_offer entity with a relation with a cardinality of 1:m.                      |
+| RDB-5 | Logical database  | The client entity shall be related to the freelancer entity with a relation called message with a cardinality of n:m.          |
+| RDB-6 | Logical database  | The database shall be normalized to the second normal form to eliminate ambiguity.                                             |
+
+>> **MER:**
+
+>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/0f68e50c-1969-4865-bd0c-0e3fdcfb0487)
 
 >> ## 3.6 Design constraints
 > # 4. Video
-> # 5. Project Management
