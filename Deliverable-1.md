@@ -33,7 +33,7 @@
 >> **Background of the problem** 
 >>> Today the informal employment rate at Colombia is at the 55,5%. Is very visible that the quantity of informal employers are more than the have of the total employment, so, this is why my S&S was born. The idea is to simplify the comunication between freelancers and clients, showing clients the habilities, work portfolio, department, city from each freelancer for connecting them efficiently.
 
->># **The software solution**
+>> **The software solution**
 >>> As said previously, is very important to simplify the connection between client and freelancer. In that sense, the system is capable to provide all the required information (name, e-mail, cellphone number, password, birth date, profession, department, city, address and profile photo) from the freelancer and connecting with the requirements from the client. The system looks up for freelancers using their city and profession in the search-bar. In addition, it uses the ranking system that clients are meant to fulfill after the freelancer service is done. The most important difficulty is the design, besides connecting all the back-front with all the services needed.
 
 
