@@ -11,60 +11,56 @@
 >> - To reduce the time clients spend searching for a suitable freelancer to address their needs.
 >> - To enable freelancers to access benefits from external entities such as banks or health and social security by closing contracts through the application.
 
->> The main functionalities of the "El que Sabe" Web Application are:
-
->> - The software will facilitate the easy connection between clients and freelance workers by providing a dedicated marketplace.
->> - Clients can find profiles of independent workers specializing in specific services and contact them via chat to request quotes.
->> - Freelancers registered on the platform can view job offers from clients and submit bids or offer their services at specified prices.
->> - Clients have the ability to rate and leave reviews for freelancers based on their work, contributing to a freelancer's overall profile score.
->> - The application will support communication, quoting, bidding, and review processes to streamline the client-freelancer interaction.
-
->> ## 1.3 Product overview
->>> ### 1.3.1 Product perspective
-
->> **a) System Interfaces:**
->>   - *User Interfaces:*
->>   - The application will feature an intuitive user interface accessible through web browsers. Users, both clients, and freelancers, will interact with the system through user-friendly profiles, job listings, chat interfaces, and review sections.
->>   - *External Interfaces:*
->>     - Although the application initially does not have a direct connection with banking or social security entities, it will collect freelancer data to demonstrate their financial capabilities. This information may be utilized by freelancers independently when seeking financial services such as loans, credit cards, or home financing.
-
->> **b) Hardware Interfaces:**
->>   - The application will be hosted on web servers accessible via standard internet browsers. Clients and freelancers will require devices with internet connectivity to access the platform.
-
->> **c) Software Interfaces:**
->>   - The system will not integrate with payment gateways. Instead, it facilitates agreements on pricing between clients and freelancers, leaving the payment method to be determined independently by the involved parties.
->>   - Compatibility with popular web browsers (e.g., Chrome, Firefox) to ensure a seamless user experience.
-
->> **d) Communications Interfaces:**
->>   - Real-time chat functionality within the application to facilitate communication between clients and freelancers.
->>   - Email notifications for important updates, job offers, and completed tasks.
-
->> **e) Operations:**
->>   - The system will be operational 24/7, allowing users to access and utilize its features at any time.
->>   - Regular maintenance and updates will be scheduled to ensure optimal performance and security.
-
->> **f) Site Adaptation Requirements:**
->>   - The application will be adaptable to various screen sizes and resolutions, ensuring a responsive design for users accessing the platform from different devices.
-
->> **g) Product Functions within the System:**
+>> Product Functions within the System:
 >>   - The application serves as a marketplace, connecting clients with freelancers offering a range of services.
 >>   - Functionality for user registration, profile creation, job listing, bidding, and review processes will be integral to the system.
 >>   - While not directly connected to banking or social security entities, the system collects freelancer data to support their independent pursuits of financial services.
 
->> **h) User Characteristics:**
->>   - The system is designed to cater to two main user groups: clients seeking services and freelancers offering their skills.
+>> ## 1.3 Product overview
+>>> ### 1.3.1 Product perspective
 
->> **i) Constraints:**
->>   - The system should comply with relevant data protection and privacy regulations.
->>   - Availability of internet connectivity for users.
+>>> **a) System Interfaces:**
+>>>   - *User Interfaces:*
+>>>   - The application will feature an intuitive user interface accessible through web browsers. Users, both clients, and freelancers, will interact with the system through user-friendly profiles, job listings, chat interfaces, and review sections.
+>>>   - *External Interfaces:*
+>>>     - Although the application initially does not have a direct connection with banking or social security entities, it will collect freelancer data to demonstrate their financial capabilities. This information may be utilized by freelancers independently when seeking financial services such as loans, credit cards, or home financing.
 
->> **j) Assumptions and Dependencies:**
->>   - Assumption: Users have basic internet literacy.
->>   - Dependency: Successful integration with external financial entities is not required; instead, freelancers will use collected data independently for financial purposes.
+>>> **b) Hardware Interfaces:**
+>>>   - The application will be hosted on web servers accessible via standard internet browsers. Clients and freelancers will require devices with internet connectivity to access the platform.
+
+>>> **c) Software Interfaces:**
+>>>   - The system will not integrate with payment gateways. Instead, it facilitates agreements on pricing between clients and freelancers, leaving the payment method to be determined independently by the involved parties.
+>>>   - Compatibility with popular web browsers (e.g., Chrome, Firefox) to ensure a seamless user experience.
+
+>>> **d) Communications Interfaces:**
+>>>   - Real-time chat functionality within the application to facilitate communication between clients and freelancers.
+>>>   - Email notifications for important updates, job offers, and completed tasks.
+
+>>> **e) Operations:**
+>>>   - The system will be operational 24/7, allowing users to access and utilize its features at any time.
+>>>   - Regular maintenance and updates will be scheduled to ensure optimal performance and security.
+
+>>> **f) Site Adaptation Requirements:**
+>>>   - The application will be adaptable to various screen sizes and resolutions, ensuring a responsive design for users accessing the platform from different devices.
+
+>>> **g) Assumptions and Dependencies:**
+>>>   - Assumption: Users have basic internet literacy.
+>>>   - Dependency: Successful integration with external financial entities is not required; instead, freelancers will use collected data independently for financial purposes.
 
 >>> ### 1.3.2 Product functions
+>>> The main functionalities of the "El Que Sabe" Web Application are:
+
+>>> - The software will facilitate the easy connection between clients and freelance workers by providing a dedicated marketplace.
+>>> - Clients can find profiles of independent workers specializing in specific services and contact them via chat to request quotes.
+>>> - Freelancers registered on the platform can view job offers from clients and submit bids or offer their services at specified prices.
+>>> - Clients have the ability to rate and leave reviews for freelancers based on their work, contributing to a freelancer's overall profile score.
+>>> - The application will support communication, quoting, bidding, and review processes to streamline the client-freelancer interaction.
+
 >>> ### 1.3.3 User characteristics
+>>> The system is designed to cater to two main user groups: clients seeking services and freelancers offering their skills.
+
 >>> ### 1.3.4 Limitations
+>>>
 >> ## 1.4 Definitions
 > # 2. References
 >> **Example of INPUT/OUTPUT**
