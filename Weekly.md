@@ -57,11 +57,11 @@ A weekly space in a short team meeting to answer individually:
 ># W3 - 17.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>>
+>>>* **This week I helped with the construccion of the CSS and HTML of the aplication, we constructed the design besides the functioning of the application with JS**
 >> * **What are you going to do this week?**
->>>
+>>>* **This week I will continue with the construction of the funcionability of the app and finish the first designs of itself**
 >>* **Did you encounter any obstacles along the way?**
->>>
+>>>* **I had some trouble understaning the syntaxis of JS but each day I am having better result with it**
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
