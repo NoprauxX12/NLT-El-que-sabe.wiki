@@ -1,9 +1,27 @@
 > # 1. Introduction
 >> ## 1.1 Purpose
->> Nowadays, the informality in Colombia is a problematic that every current government tries to reduce, to fight, to do everything is possible to make the rate lower. However, we got to the conclussion that our goal should not be to eliminate it, but to systematize it. There is nothing wrong obout informality or in offering services as freelancer. The real problem is the guarantees that those who work like that have. In that order of ideas, if we can track people incomes, their day to day activities, then would be easier to demonstrate before investors and government institutions that we have a system that is consistent in the compilition of labor record, and we
+>> The main purpose of this web development is to systematize informality in Colombia in favor, not of reducing it, but of facilitating it, ensuring it and normalizing it as a dignified way of working and offering services independently.
 >> ## 1.2 Scope
+>> The "El que Sabe" web application is designed to systematize informality in Colombia, aiming not to diminish it but to facilitate, ensure, and normalize it as a dignified means of working and offering services independently. The application serves as a dedicated marketplace connecting clients with freelance workers offering services like plumbing, electrical work, locksmithing, carpentry, etc.
+
+>>The application addresses the following goals and objectives:
+
+>> - To assist freelancers in gaining visibility among potential clients.
+>> - To seamlessly integrate informal workers into the labor market.
+>> - To reduce the time clients spend searching for a suitable freelancer to address their needs.
+>> - To enable freelancers to access benefits from external entities such as banks or health and social security by closing contracts through the application.
+
+>> The main functionalities of the "El que Sabe" Web Application are:
+
+>> - The software will facilitate the easy connection between clients and freelance workers by providing a dedicated marketplace.
+>> - Clients can find profiles of independent workers specializing in specific services and contact them via chat to request quotes.
+>> - Freelancers registered on the platform can view job offers from clients and submit bids or offer their services at specified prices.
+>> - Clients have the ability to rate and leave reviews for freelancers based on their work, contributing to a freelancer's overall profile score.
+>> - The application will support communication, quoting, bidding, and review processes to streamline the client-freelancer interaction.
+
 >> ## 1.3 Product overview
 >>> ### 1.3.1 Product perspective
+>> 
 >>> ### 1.3.2 Product functions
 >>> ### 1.3.3 User characteristics
 >>> ### 1.3.4 Limitations
