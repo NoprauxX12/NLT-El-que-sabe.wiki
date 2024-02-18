@@ -1,6 +1,6 @@
 > # 1. Introduction
 >> ## 1.1 Purpose
->> 
+>> Nowadays, the informality in Colombia is a problematic that every current government tries to reduce, to fight, to do everything is possible to make the rate lower. However, we got to the conclussion that our goal should not be to eliminate it, but to systematize it. There is nothing wrong obout informality or in offering services as freelancer. The real problem is the guarantees that those who work like that have. In that order of ideas, if we can track people incomes, their day to day activities, then would be easier to demonstrate before investors and government institutions that we have a system that is consistent in the compilition of labor record, and we
 >> ## 1.2 Scope
 >> ## 1.3 Product overview
 >>> ### 1.3.1 Product perspective
