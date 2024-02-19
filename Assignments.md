@@ -8,7 +8,7 @@
 
 >> ## Mock-Ups
 >>> **Home Pages:**
->>>![El Que Sabe - Desktop  No Registered](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/5f7e0995-856b-49f7-8cb1-78d
+>>>![El Que Sabe - Desktop  No Registered](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/5b821f85-1ba7-4153-8cc0-0ed64c12b121)
 >>>![El Que Sabe - Desktop  Registered as Client](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/9363be03-858c-41e6-8cf8-10e1830ad659)
 >>>![El Que Sabe - Desktop  Registered as Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/756945e1-a443-45c8-ad71-b58b9dfbe601)
 
