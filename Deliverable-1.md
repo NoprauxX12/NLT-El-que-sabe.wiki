@@ -93,7 +93,7 @@
 >> - **IFR:** Input Functional Requirement
 >> - **PFR:** Processing Functional Requirement
 >> - **OFR:** Output Functional Requirement
->> - **PEFR:* Persistence Functional Requirement
+>> - **PEFR:** Persistence Functional Requirement
 >> - **NFR:** Non-functional Requirement
 >> - **DBR:** Database Requirement
 >> - **ERD:** Entity-Relation Diagram
