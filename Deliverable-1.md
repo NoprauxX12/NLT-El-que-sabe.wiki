@@ -85,6 +85,18 @@
 >>>> [Decree No. 1360 of June 23, 1989](https://www.wipo.int/wipolex/es/text/126038)
 
 >> ## 1.4 Definitions
+>> - **Freelancer:** Said of a person who offers their services autonomously and independently.
+>> - **Informality:** "It is an employment relationship that is not subject to national legislation, does not comply with the payment tax, does not have coverage social protection, and lacks benefits related to employment". (OIT)
+
+>> ## 1.5 Acronyms and abbreviations
+>> - **GCP:** Google Cloud Platform
+>> - **IFR:** Input Functional Requirement
+>> - **PFR:** Processing Functional Requirement
+>> - **OFR:** Output Functional Requirement
+>> - **PEFR:* Persistence Functional Requirement
+>> - **NFR:** Non-functional Requirement
+>> - **DBR:** Database Requirement
+>> - **ERD:** Entity-Relation Diagram
 
 > # 2. References
 >> **Example of INPUT/OUTPUT**
@@ -185,32 +197,32 @@
 >> ## 3.3 Usability requeriments
 | #   | Type       | Requirement                                                                                                               |
 | --- | ---------- | -------------------------------------------------------------------------------------------------------------------------- |
-| RNF-1 | Usability | The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements. |
-| RNF-2 | Usability | The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes. |
-| RNF-3 | Usability | Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users. |
-| RNF-4 | Usability | User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information. |
+| NFR-1 | Usability | The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements. |
+| NFR-2 | Usability | The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes. |
+| NFR-3 | Usability | Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users. |
+| NFR-4 | Usability | User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information. |
 
 
 >> ## 3.4 Performance requeriments
 | #   | Type         | Requirement                                                                                                                |
 | --- | ------------ | --------------------------------------------------------------------------------------------------------------------------- |
-| RNF-5 | Performance | Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations. |
-| RNF-6 | Performance | The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations. |
-| RNF-7 | Performance | Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second. |
-| RNF-8 | Performance | The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base. |
+| NFR-5 | Performance | Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations. |
+| NFR-6 | Performance | The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations. |
+| NFR-7 | Performance | Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second. |
+| NFR-8 | Performance | The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base. |
 
 
 >> ## 3.5 Logical database requeriments
 | #   | Type               | Requirement                                                                                                                    |
 | --- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| RDB-1 | Logical database  | The database shall have 4 main entities: client, freelancer, contract offer, and previous work.                                |
-| RDB-2 | Logical database  | The client entity shall be related to the freelancer entity with a relation called contract with a cardinality of n:m.         |
-| RDB-3 | Logical database  | The client entity shall be related to the freelancer entity with a relation called view with a cardinality of n:m.             |
-| RDB-4 | Logical database  | The client entity shall be related to the contract_offer entity with a relation with a cardinality of 1:m.                      |
-| RDB-5 | Logical database  | The client entity shall be related to the freelancer entity with a relation called message with a cardinality of n:m.          |
-| RDB-6 | Logical database  | The database shall be normalized to the second normal form to eliminate ambiguity.                                             |
+| DBR-1 | Logical database  | The database shall have 4 main entities: client, freelancer, contract offer, and previous work.                                |
+| DBR-2 | Logical database  | The client entity shall be related to the freelancer entity with a relation called contract with a cardinality of n:m.         |
+| DBR-3 | Logical database  | The client entity shall be related to the freelancer entity with a relation called view with a cardinality of n:m.             |
+| DBR-4 | Logical database  | The client entity shall be related to the contract_offer entity with a relation with a cardinality of 1:m.                      |
+| DBR-5 | Logical database  | The client entity shall be related to the freelancer entity with a relation called message with a cardinality of n:m.          |
+| DBR-6 | Logical database  | The database shall be normalized to the second normal form to eliminate ambiguity.                                             |
 
->> **MER:**
+>> **ERD:**
 
 >> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/0f68e50c-1969-4865-bd0c-0e3fdcfb0487)
 
