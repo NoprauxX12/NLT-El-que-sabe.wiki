@@ -73,11 +73,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>>
+>>> I wrote the introduction for the deliverable 1, and checked the functional requirements.
 >> * **What are you going to do this week?**
->>>
+>>> I am going to prepare a little presentation for the Sprint Review.
 >>* **Did you encounter any obstacles along the way?**
->>>
+>>> A lot. While I was writing the introduction, a lot of questions came up, but after a little research and seeing some examples, I could figure it out.
 
 
 
