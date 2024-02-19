@@ -186,4 +186,4 @@
 
 >> ## 3.6 Design constraints
 > # 4. Video
-> [El Que Sabe - Video Presentation](https://youtu.be/6yQvvX_Afro)
+> [El Que Sabe - Video Presentation](https://youtu.be/Gr4o3sNVqbc)
