@@ -1,11 +1,33 @@
 > # Week 1
 
 >> ## Product Vision Board
->>![myS S - Product Vision Board](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/e2f92607-9a6a-4970-84bd-fc174672fe4f)
+>>![El Que Sabe - Product Vision Board](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/b856e91a-ab85-40fc-b4b4-26047ead0fff)
 
 >> ## MOSCOW
->>![myS S - MOSCOW](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/9958aa67-0b40-4d9f-8710-15d21de4201e)
+>>![El Que Sabe - MOSCOW](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/3ce3f598-e047-419b-9c5c-701a645f4b6d)
 
+>> ## Mock-Ups
+>>> **Home Pages:**
+>>>![El Que Sabe - Desktop  No Registered](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/5f7e0995-856b-49f7-8cb1-78d
+>>>![El Que Sabe - Desktop  Registered as Client](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/9363be03-858c-41e6-8cf8-10e1830ad659)
+>>>![El Que Sabe - Desktop  Registered as Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/756945e1-a443-45c8-ad71-b58b9dfbe601)
+
+>>> **Log in:**
+>>>![Log In - Cliente](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/201085eb-3df5-4523-a75e-c3a049219dff)
+b5350125e)
+>>>![Log In - Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/bbe02d33-6281-46f9-a442-f1ec03d7825a)
+
+>>> **Sign Up:**
+>>>![Sign Up - Cliente](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/d02c5f02-3536-4489-97ab-1f6b943c077e)
+>>>![Sign Up - Cliente (2)](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/7875edfa-fc88-4da0-8df9-8d49a06500e3)
+>>>![Sign Up - Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/5a2abfb5-cfde-4963-988d-326bc2a46c8e)
+>>>![Sign Up - Freelancer (2)](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/46219bb9-c282-43b6-885c-be193f669550)
+
+>>> **Profile:**
+>>>![Profile - Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/01d45d0d-d452-4a9d-a98d-458d6a8d5dad)
+>>>![Profile - Client](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/f1385e80-eb5f-4fc0-8269-86c43897d907)
+
+>>> *Atributions:* All the images used in the designs were taken from [https://www.freepik.es](https://www.freepik.es)
 
 > # Week 2
 
