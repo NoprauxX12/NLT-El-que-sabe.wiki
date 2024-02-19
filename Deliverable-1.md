@@ -117,6 +117,7 @@
 >>> **End messages:** N/A
 
 >> ## 3.2 Functions
+>> *Note:* More functions are being drafted.
 | #    | Type         | Requirement                                                                                                                                                                                                                                                |
 | ---- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | IFR1 | Input        | The system shall provide the user with the ability to sign up for the app as a freelancer by name, e-mail, cellphone number, password, birth date, profession or occupation that tells the services that wants to offer, academic information, description, department, city and a profile photo, if and only if, accepts terms and conditions. |
