@@ -56,8 +56,36 @@
 >>> The system is designed to cater to two main user groups: clients seeking services and freelancers offering their skills.
 
 >>> ### 1.3.4 Limitations
->>>
+>>> The following laws should be taken into account during the development of the app:
+
+>>> - **Article 34. Independent contractors**
+>>>> 1o) Independent contractors and, therefore, true {employers} and not representatives or intermediaries, are natural or legal persons who contract the execution of one or more works or the provision of services for the benefit of third parties, for a specific price, assuming all risks, to carry them out with their own means and with technical and managerial freedom and autonomy. But the beneficiary of the work or owner of the work, unless it involves tasks outside the normal activities of his company or business, will be jointly responsible with the contractor for the value of the salaries and the benefits and compensation to which they are entitled. right of the workers, solidarity that does not prevent the beneficiary from stipulating with the contractor the guarantees of the case or from repeating against him what was paid to those workers.
+
+>>>> 2o) The beneficiary of the work or owner of the work will also be jointly and severally responsible, under the conditions established in the previous section, for the obligations of the subcontractors towards their workers, even in the event that the contractors are not authorized to contract subcontractor services.
+
+>>>> [Colombia Art. 34 Código Sustantivo del Trabajo](https://leyes.co/codigo_sustantivo_del_trabajo/34.htm)
+
+>>> - **Article 37. Form**
+>>>> The employment contract can be verbal or written; for its validity does not require any special form, unless expressly provided otherwise.
+>>>> [Colombia Art. 37 Código Sustantivo del Trabajo](https://leyes.co/codigo_sustantivo_del_trabajo/37.htm)
+
+>>> - **Article 38. Verbal contract**
+>>>> When the contract is oral, the {employer} and the worker must agree, at least on the following points:
+>>>> 1. The nature of the work and the place where it is to be carried out;
+>>>> 2. The amount and form of remuneration, whether per unit of time, per work performed, per task, piecework or any other, and the periods that regulate its payment;
+>>>> 3. The duration of the contract.
+>>>> [Colombia Art. 38 Código Sustantivo del Trabajo](https://leyes.co/codigo_sustantivo_del_trabajo/38.htm)
+
+>>> - **Personal Data Protection Law or Law 1581 of 2012**
+>>>> It recognizes and protects the right that all people have to know, update and rectify the information that has been collected about them in databases or files that are susceptible to processing by entities of a public or private nature.
+>>>> [Protección de Datos Personales](https://www.minambiente.gov.co/wp-content/uploads/2023/03/DS-E-GET-01.pdf)
+
+>>> - **Decree No. 1360 of June 23, 1989**
+>>>> By which the registration of software in the National Copyright Registry is regulated.
+>>>> [Decree No. 1360 of June 23, 1989](https://www.wipo.int/wipolex/es/text/126038)
+
 >> ## 1.4 Definitions
+
 > # 2. References
 >> **Example of INPUT/OUTPUT**
 
@@ -78,7 +106,7 @@
 
 >>> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/145168362/3cceabb4-59d5-410a-93c6-6fddd0aec31a)
 
->>> **ref:** ciudades y A. M. y centros poblados y rural disperso Año enero-diciembre, 23. (s/f). Trimestre octubre - diciembre 2023. Gov.co. Retrieved on February 17 of 2024, from https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-oct-dic2023.pdf
+>>> **ref:** ciudades y A. M. y centros poblados y rural disperso Año enero-diciembre, 23. (s/f). Trimestre octubre - diciembre 2023. Gov.co. Retrieved on February 17, 2024, from https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIHEISS-oct-dic2023.pdf
 
 >> **Background of the problem** 
 >>> Today the informal employment rate at Colombia is at the 55,5%. Is very visible that the quantity of informal employers are more than the have of the total employment, so, this is why my S&S was born. The idea is to simplify the comunication between freelancers and clients, showing clients the habilities, work portfolio, department, city from each freelancer for connecting them efficiently.
@@ -118,6 +146,7 @@
 
 >> ## 3.2 Functions
 >> *Note:* More functions are being drafted.
+
 | #    | Type         | Requirement                                                                                                                                                                                                                                                |
 | ---- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | IFR1 | Input        | The system shall provide the user with the ability to sign up for the app as a freelancer by name, e-mail, cellphone number, password, birth date, profession or occupation that tells the services that wants to offer, academic information, description, department, city and a profile photo, if and only if, accepts terms and conditions. |
