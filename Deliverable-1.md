@@ -43,10 +43,6 @@
 >>> **f) Site Adaptation Requirements:**
 >>>   - El Que Sabe n will be adaptable to various screen sizes and resolutions, ensuring a responsive design for users accessing the platform from different devices.
 
->>> **g) Assumptions and Dependencies:**
->>>   - Assumption: Users have basic internet literacy.
->>>   - Dependency: Successful integration with external financial entities is not required; instead, freelancers will use collected data independently for financial purposes.
-
 >>> ### 1.3.2 Product functions
 >>> The main functionalities of the "El Que Sabe" Web Application are:
 
