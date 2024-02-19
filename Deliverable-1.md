@@ -90,7 +90,20 @@
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
->> 
+>> **Cloud Service Provider (Google Cloud Platform - GCP):**
+>> **Name of item:** Google Cloud Platform (GCP)
+>> **Description of purpose:** The primary cloud service provider for hosting and managing the application infrastructure.
+>> **Source of input or destination of output:** Bidirectional communication for hosting and accessing application services.
+>> **Valid range, accuracy, and/or tolerance:** N/A
+>> **Units of measure:** N/A
+>> **Timing:** Real-time for data storage, processing, and retrieval.
+>> **Relationships to other inputs/outputs:** Interconnected with various application components for seamless operation.
+>> **Screen formats/organization:** N/A
+>> **Window formats/organization:** N/A
+>> **Data formats:** Utilizes standard data formats for communication and storage within Google Cloud services.
+>> **Command formats:** N/A
+>> **End messages:** N/A
+
 >> ## 3.2 Functions
 | #    | Type         | Requirement                                                                                                                                                                                                                                                |
 | ---- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
