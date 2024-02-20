@@ -198,18 +198,19 @@
 | #   | Type       | Requirement                                                                                                               |
 | --- | ---------- | -------------------------------------------------------------------------------------------------------------------------- |
 | NFR-1 | Usability | The system should be well-documented, with clear documentation provided for developers, administrators, and end-users to facilitate troubleshooting, maintenance, and future enhancements. |
-| NFR-2 | Usability | The user interface should be intuitive and easy to navigate, with clear instructions provided for each step of the registration, login, and profile editing processes. |
-| NFR-3 | Usability | Error handling mechanisms should be in place to gracefully handle unexpected system failures and provide informative error messages to users. |
+| NFR-2 | Usability | The user interface should show on screen instructions provided for each step of the registration, login, and profile editing processes. |
+| NFR-3 | Usability | The system should handle unexpected system failures and provide informative error messages to users. |
 | NFR-4 | Usability | User passwords must be securely stored using hashing algorithms and encryption techniques to prevent unauthorized access to sensitive information. |
-
+| NFR-5 | Usability | System components and displays should be understandable and intuitive for unassisted navigation. | 
 
 >> ## 3.4 Performance requeriments
 | #   | Type         | Requirement                                                                                                                |
 | --- | ------------ | --------------------------------------------------------------------------------------------------------------------------- |
-| NFR-5 | Performance | Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations. |
-| NFR-6 | Performance | The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations. |
-| NFR-7 | Performance | Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second. |
-| NFR-8 | Performance | The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base. |
+| NFR-6 | Performance | Database sharding or partitioning strategies should be employed to distribute data across multiple servers and prevent bottlenecks in data retrieval operations. |
+| NFR-7 | Performance | The system should be able to handle concurrent user logins and registrations without significant latency, aiming for response times of under 2 seconds for most operations. |
+| NFR-8 | Performance | Database queries should be optimized to ensure quick retrieval of user information and search results, with a target response time of under 1 second. |
+| NFR-9 | Performance | The system should be able to handle a large number of simultaneous searches and interactions, ensuring scalability to accommodate potential growth in user base. |
+| NFR-10 | Performance | The system shall provide the user with the ability to receive messages through the chat in no more than 3 seconds after sended. |
 
 
 >> ## 3.5 Logical database requeriments
