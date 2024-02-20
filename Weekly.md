@@ -65,11 +65,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>>
+>>> I established the ERD model for the database and implement it in mySQL. Also, I started creating the login and sign up screens on HTML and CSS.
 >> * **What are you going to do this week?**
->>>
+>>> I am going to migrate to React all the things done previously.
 >>* **Did you encounter any obstacles along the way?**
->>>
+>>> I had a few problems with the HTTP responses, but I could figure it out, and I had to investigate about how to make the designs mobile responsive.
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
