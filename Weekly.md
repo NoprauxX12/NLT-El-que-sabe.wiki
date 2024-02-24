@@ -82,11 +82,11 @@ A weekly space in a short team meeting to answer individually:
 ># W4 - 24.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>>* **I used this week to understand the JS syntaxis for my requirement so that I could work on it. I used Bootstrap for the forms in the Sign Up and the logic for the sign Up page (Password confirmation, and user type)**
+>>> **I used this week to understand the JS syntaxis for my requirement so that I could work on it. I used Bootstrap for the forms in the Sign Up and the logic for the sign Up page (Password confirmation, and user type)**
 >> * **What are you going to do this week?**
->>>* **I will work on the Log In screen, using the logic for this conection with the DataBase and redireccting it to the main page**
+>>> **I will work on the Log In screen, using the logic for this conection with the DataBase and redireccting it to the main page**
 >>* **Did you encounter any obstacles along the way?**
->>>* **I had some trouble with the logic of the code, but it's natural in this moment because I am finally understanding the syntaxis of JS**
+>>> **I had some trouble with the logic of the code, but it's natural in this moment because I am finally understanding the syntaxis of JS**
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
