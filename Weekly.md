@@ -90,17 +90,17 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>> I finished the home screen with help of Juan José for the first sprint review.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to create the search bar and its functionality, also I am going to improve the home screen.
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> No so far.
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I did the high level design and a part of the CSS for the home screen.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to design the profile screen and its functionality.
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> I did not know a lot of things about React, but I made some research and learned about it.
 
