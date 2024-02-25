@@ -7,14 +7,12 @@
 >>The application addresses the following goals and objectives:
 
 >> - To assist freelancers in gaining visibility among potential clients.
->> - To seamlessly integrate informal workers into the labor market.
+>> - To seamlessly integrate informal workers into the labor market and help them become independent.
 >> - To reduce the time clients spend searching for a suitable freelancer to address their needs.
->> - To enable freelancers to access benefits from external entities such as banks or health and social security by closing contracts through the application.
 
 >> Product Functions within the System:
 >>   - The application serves as a marketplace, connecting clients with freelancers offering a range of services.
 >>   - Functionality for user registration, profile creation, job listing, bidding, and review processes will be integral to the system.
->>   - While not directly connected to banking or social security entities, the system collects freelancer data to support their independent pursuits of financial services.
 
 >> ## 1.3 Product overview
 >>> ### 1.3.1 Product perspective
@@ -22,8 +20,6 @@
 >>> **a) System Interfaces:**
 >>>   - *User Interfaces:*
 >>>   - The application will feature an intuitive user interface accessible through web browsers. Users, both clients, and freelancers, will interact with the system through user-friendly profiles, job listings, chat interfaces, and review sections.
->>>   - *External Interfaces:*
->>>     - Although the application initially does not have a direct connection with banking or social security entities, it will collect freelancer data to demonstrate their financial capabilities. This information may be utilized by freelancers independently when seeking financial services such as loans, credit cards, or home financing.
 
 >>> **b) Hardware Interfaces:**
 >>>   - The application will be hosted on web servers accessible via standard internet browsers. Clients and freelancers will require devices with internet connectivity to access the platform.
