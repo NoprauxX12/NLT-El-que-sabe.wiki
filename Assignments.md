@@ -1,7 +1,8 @@
 > # Week 1
 
 >> ## Product Vision Board
->>![El Que Sabe - Product Vision Board](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/b856e91a-ab85-40fc-b4b4-26047ead0fff)
+>>![El Que Sabe - Product Vision Board](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/7d38fec7-39e5-419d-9067-c2e8930315d2)
+
 
 >> ## MOSCOW
 >>![El Que Sabe - MOSCOW](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/3ce3f598-e047-419b-9c5c-701a645f4b6d)
