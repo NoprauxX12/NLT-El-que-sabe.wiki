@@ -1,8 +1,8 @@
 > # 1. Introduction
 >> ## 1.1 Purpose
->> The main purpose of this web development is to create a intermediary in order to systematize informality in Colombia in favor of facilitating it, ensuring it and normalizing it as a dignified way of working and offering services independently.
+>> The main purpose of this web development is to create a intermediary between freelancers and clients, in order to systematize informality in Colombia in favor of facilitating it, ensuring it and normalizing it as a dignified way of working and offering services independently.
 >> ## 1.2 Scope
->> The "El Que Sabe" web application is designed to systematize informality in Colombia, aiming not to diminish it but to facilitate, ensure, and normalize it as a dignified means of working and offering services independently. The application serves as a dedicated marketplace connecting clients with freelance workers offering services like plumbing, electrical work, locksmithing, carpentry, etc.
+>> The application serves as a dedicated marketplace connecting clients with freelance workers offering services like plumbing, electrical work, locksmithing, carpentry, etc.
 
 >>The application addresses the following goals and objectives:
 
