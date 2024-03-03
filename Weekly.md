@@ -3,6 +3,7 @@ A weekly space in a short team meeting to answer individually:
 * What are you going to do this week?
 * Did you encounter any obstacles along the way?
 
+# Sprint 1
 ># W1 - 3.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
@@ -104,3 +105,30 @@ A weekly space in a short team meeting to answer individually:
 >>* **Did you encounter any obstacles along the way?**
 >>> I did not know a lot of things about React, but I made some research and learned about it.
 
+
+# Sprint 2
+
+># W1 - 3.03.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
