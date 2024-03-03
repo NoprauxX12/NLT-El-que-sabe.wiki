@@ -4,7 +4,7 @@ A weekly space in a short team meeting to answer individually:
 * Did you encounter any obstacles along the way?
 
 # Sprint 1
-># W1 - 3.02.2024
+>## W1 - 3.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> I created the git-hub repository, organized the repository in it's first organization and searched for schemas for the first mock-up. 
@@ -29,7 +29,7 @@ A weekly space in a short team meeting to answer individually:
 >> * **Did you encounter any obstacles along the way?**
 >>> No so far.
 
-># W2 - 10.02.2024
+>## W2 - 10.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> I searched for different templates from Bootstrap for making the design for our application.
@@ -55,7 +55,7 @@ A weekly space in a short team meeting to answer individually:
 >> * **Did you encounter any obstacles along the way?**
 >>> I do not understand very well the difference between some sub points of the introduction section in the deliverable 1.
 
-># W3 - 17.02.2024
+>## W3 - 17.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>>* **This week I helped with the construccion of the CSS and HTML of the aplication, we constructed the design besides the functioning of the application with JS**
@@ -80,7 +80,7 @@ A weekly space in a short team meeting to answer individually:
 >>* **Did you encounter any obstacles along the way?**
 >>> A lot. While I was writing the introduction, a lot of questions came up, but after a little research and seeing some examples, I could figure it out.
 
-># W4 - 24.02.2024
+>## W4 - 24.02.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> **I used this week to understand the JS syntaxis for my requirement so that I could work on it. I used Bootstrap for the forms in the Sign Up and the logic for the sign Up page (Password confirmation, and user type)**
@@ -108,7 +108,7 @@ A weekly space in a short team meeting to answer individually:
 
 # Sprint 2
 
-># W1 - 3.03.2024
+>## W1 - 3.03.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> 
