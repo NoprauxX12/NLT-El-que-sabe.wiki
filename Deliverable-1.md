@@ -126,31 +126,7 @@
 
 > # 3. Specific requeriments
 >> ## 3.1 External interfaces
->> **Cloud Service Provider (Google Cloud Platform - GCP):**
-
->>> **Name of item:** Google Cloud Platform (GCP)
-
->>> **Description of purpose:** The primary cloud service provider for hosting and managing the application infrastructure.
-
->>> **Source of input or destination of output:** Bidirectional communication for hosting and accessing application services.
-
->>> **Valid range, accuracy, and/or tolerance:** N/A
-
->>> **Units of measure:** N/A
-
->>> **Timing:** Real-time for data storage, processing, and retrieval.
-
->>> **Relationships to other inputs/outputs:** Interconnected with various application components for seamless operation.
-
->>> **Screen formats/organization:** N/A
-
->>> **Window formats/organization:** N/A
-
->>> **Data formats:** Utilizes standard data formats for communication and storage within Google Cloud services.
-
->>> **Command formats:** N/A
-
->>> **End messages:** N/A
+>>> The system does not rely on external interfaces, as all business logic is executed on the server side, eliminating the need for information exchange with external systems. Therefore, there are no external interfaces integrated into the current software architecture.
 
 >> ## 3.2 Functions
 >> *Note:* More functions are being drafted.
@@ -215,7 +191,7 @@
 | DBR-1 | Logical database  | The database shall have 4 main entities: client, freelancer, contract offer, and previous work.                                |
 | DBR-2 | Logical database  | The client entity shall be related to the freelancer entity with a relation called contract with a cardinality of n:m.         |
 | DBR-3 | Logical database  | The client entity shall be related to the freelancer entity with a relation called view with a cardinality of n:m.             |
-| DBR-4 | Logical database  | The client entity shall be related to the contract_offer entity with a relation with a cardinality of 1:m.                      |
+| DBR-4 | Logical database  | The client entity shall be related to the contract offer entity with a relation with a cardinality of 1:m.                      |
 | DBR-5 | Logical database  | The client entity shall be related to the freelancer entity with a relation called message with a cardinality of n:m.          |
 | DBR-6 | Logical database  | The database shall be normalized to the second normal form to eliminate ambiguity.                                             |
 
@@ -224,5 +200,6 @@
 >> ![image](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/119500225/0f68e50c-1969-4865-bd0c-0e3fdcfb0487)
 
 >> ## 3.6 Design constraints
+>>> The sign-up form must inform the user, within the terms and conditions of the application, that their data will be protected in accordance with Law 1581 of 2012.
 > # 4. Video
 > [El Que Sabe - Video Presentation](https://youtu.be/Gr4o3sNVqbc)
