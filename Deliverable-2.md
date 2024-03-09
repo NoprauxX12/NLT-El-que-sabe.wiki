@@ -3,7 +3,7 @@
 >> ![Deployment Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/06e64349-1849-4f4f-8ffe-b0fbef0e6a71)
 
 > ## 1.2. Component Diagram
->> ![Component Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/367481df-6a7b-4f67-b780-3f70b2ec0952)
+>> ![Component Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/b3820a19-7605-4253-98c1-0728d0dea1e1)
 
 > ## 1.3. Data Model
 >> 
