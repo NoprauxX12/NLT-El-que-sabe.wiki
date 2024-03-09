@@ -15,7 +15,6 @@
 
 >>> **Log in:**
 >>>>![Log In - Cliente](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/201085eb-3df5-4523-a75e-c3a049219dff)
-b5350125e)
 >>>>![Log In - Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/bbe02d33-6281-46f9-a442-f1ec03d7825a)
 
 >>> **Sign Up:**
