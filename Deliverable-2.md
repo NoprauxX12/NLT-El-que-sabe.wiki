@@ -9,7 +9,7 @@
 >> 
 
 # 2. Mockups
-> ## Home Screens
+> **Home Screens**
 >>> **El Que Sabe - Desktop [No Registered]**
 >>> ![El Que Sabe - Desktop  No Registered](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/5b821f85-1ba7-4153-8cc0-0ed64c12b121)
 >>> **El Que Sabe - Desktop [Registered as Client]**
@@ -17,14 +17,14 @@
 >>> **El Que Sabe - Desktop [Registered as Freelancer]**
 >>> ![El Que Sabe - Desktop  Registered as Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/756945e1-a443-45c8-ad71-b58b9dfbe601)
 
-> ## Login
+> **Login**
 >>> **Login - Client**
 >>>![Log In - Cliente](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/201085eb-3df5-4523-a75e-c3a049219dff)
 b5350125e)
 >>> **Login - Freelancer**
 >>>![Log In - Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/bbe02d33-6281-46f9-a442-f1ec03d7825a)
 
-> ## Sign Up
+> **Sign Up**
 >>> **Sign Up - Client**
 >>>![Sign Up - Cliente](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/d02c5f02-3536-4489-97ab-1f6b943c077e)
 >>>![Sign Up - Cliente (2)](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/7875edfa-fc88-4da0-8df9-8d49a06500e3)
@@ -32,7 +32,7 @@ b5350125e)
 >>>![Sign Up - Freelancer](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/5a2abfb5-cfde-4963-988d-326bc2a46c8e)
 >>>![Sign Up - Freelancer (2)](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/46219bb9-c282-43b6-885c-be193f669550)
 
-> ## Profiles
+> **Profiles**
 >>> **Profile - Client**
 >>>![Profile - Client](https://github.com/NoprauxX12/New-Logic-Technology--MyS-S/assets/157763552/f1385e80-eb5f-4fc0-8269-86c43897d907)
 >>> **Profile - Freelancer**
