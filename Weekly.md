@@ -108,7 +108,7 @@ A weekly space in a short team meeting to answer individually:
 
 # Sprint 2
 
->## W1 - 3.03.2024
+>## W5 - 3.03.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> I started designing the login screen.
@@ -132,3 +132,28 @@ A weekly space in a short team meeting to answer individually:
 >>> I am going to implement the freelancer profile.
 >>* **Did you encounter any obstacles along the way?**
 >>> Yes, I did not understand very well the structure of the project, but after some research, I could understand it.
+
+>## W6 - 9.03.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>>
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
