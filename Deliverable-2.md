@@ -6,6 +6,8 @@
 >> ![Component Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/b3820a19-7605-4253-98c1-0728d0dea1e1)
 
 > ## 1.3. Data Model
+![model](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/119500225/40177345-5106-4170-b757-e78de4992401)
+
 >> 
 
 # 2. Mockups
