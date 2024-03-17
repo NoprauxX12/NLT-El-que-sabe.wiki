@@ -144,11 +144,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>>  the last week i have done some improves to the home screen and navbar desing
 >> * **What are you going to do this week?**
->>>
+>>> this week i'm gonna work on terms and conditios to our web application.
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> i have not enaugh information about how i have to write it.
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
