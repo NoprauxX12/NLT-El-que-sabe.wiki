@@ -157,3 +157,28 @@ A weekly space in a short team meeting to answer individually:
 >>> 
 >>* **Did you encounter any obstacles along the way?**
 >>> 
+
+>## W7 - 16.03.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>>  
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
