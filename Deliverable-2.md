@@ -43,4 +43,4 @@
 
 
 # 3. Video
-> 
+> [Sprint #2 NLT](https://youtu.be/ob3zJ1lH3-o)
