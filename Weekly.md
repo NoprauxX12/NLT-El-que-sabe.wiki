@@ -152,11 +152,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I started implementing the freelancers profile and finished the CSS design.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to make the connection of the views with the controller and model.
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> I did not understand very well the HTTP methods and how to use them within the system.
 
 >## W7 - 16.03.2024
 >> **Juan Sebastián Lizcano Urrea**
@@ -177,8 +177,8 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I almost finished the connection between the views and the controllers and model.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to make some corrections to the backlog suggested by the tutor.
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> No so far.
