@@ -136,11 +136,11 @@ A weekly space in a short team meeting to answer individually:
 >## W6 - 9.03.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I started working in the post page, I am already working in the logic of the page for getting and receiving the information in the data base.
 >> * **What are you going to do this week?**
->>> 
+>>> I will finish the logic of the Post page and then I will implement the service in the Main Page for having a button only if you are already registered for making post, perhaps, the button will only appear if you are registered as client
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> I have some trouble getting the logic for the page but I will find the way out of the problem.
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
@@ -161,11 +161,11 @@ A weekly space in a short team meeting to answer individually:
 >## W7 - 16.03.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I finished with the Post page. Logic and design for it.
 >> * **What are you going to do this week?**
->>> 
+>>> I will continue working brevely in the Log in Page because we will have it for the last Sprint.
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> I have no issue in the Page by now.
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
