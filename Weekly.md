@@ -186,24 +186,24 @@ A weekly space in a short team meeting to answer individually:
 >## W8 - 23.03.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I made corrections for the login authentication.
 >> * **What are you going to do this week?**
->>> 
->>* **Did you encounter any obstacles along the way?**
->>> 
+>>> After the sprint planning, I will have more knowledge for what I am going to do. By now, I am finishing some login page features.
+>> * **Did you encounter any obstacles along the way?**
+>>> I am having some trouble in finding out how to upload the images for the posts.
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>>  
+>>>  I made upgrades for the landing page.
 >> * **What are you going to do this week?**
->>> 
->>* **Did you encounter any obstacles along the way?**
->>> 
+>>> After the sprint planning, I will have more knowledge for what I am going to do.
+>> * **Did you encounter any obstacles along the way?**
+>>> No so far.
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I finished the implementation of the profile page for the freelancers.
 >> * **What are you going to do this week?**
->>> 
+>>> After the sprint planning, I will have more knowledge for what I am going to do.
 >>* **Did you encounter any obstacles along the way?**
->>> 
+>>> I had some trouble to understand how to make the page of the editable profiles.
