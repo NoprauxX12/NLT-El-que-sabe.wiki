@@ -16,10 +16,10 @@ A monthly space in a short team meeting to answer as a team:
 
 # Sprint 2
 > **What should we continue doing (best practices)?**
->> 
+>> Keep developping the app with full functions implemented by each of us.
 
 > **What should we start doing (process improvements)?**
->> 
+>> Juan José and Juan Sebastián commit to starting to make progress each week, avoiding accumulating work until the last minute.
 
 > **What should we stop doing (process problems and bottlenecks)?**
->> 
+>> Stop procrastinating and being more conscious of what we are doing, keeping in mind the goals that we put at the beginning of the project and the functions planned in the backlog.
