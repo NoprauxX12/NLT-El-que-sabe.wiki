@@ -182,3 +182,28 @@ A weekly space in a short team meeting to answer individually:
 >>> I am going to make some corrections to the backlog suggested by the tutor.
 >>* **Did you encounter any obstacles along the way?**
 >>> No so far.
+
+>## W8 - 23.03.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>>  
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>>* **Did you encounter any obstacles along the way?**
+>>> 
