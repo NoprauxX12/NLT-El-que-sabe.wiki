@@ -207,3 +207,31 @@ A weekly space in a short team meeting to answer individually:
 >>> After the sprint planning, I will have more knowledge for what I am going to do.
 >>* **Did you encounter any obstacles along the way?**
 >>> I had some trouble to understand how to make the page of the editable profiles.
+
+
+# Sprint 3
+
+>## W1 - 6.04.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
