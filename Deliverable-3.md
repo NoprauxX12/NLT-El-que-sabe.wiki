@@ -5,6 +5,7 @@
 
 > ## 1.2. Component Diagram
 >> ![Components Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/ac999fea-6067-43e6-a7b2-6768b9bd3ea6)
+
 >> _**Changes to the diagram:** The main changes made to the diagram were the change of the name of the Job Offers module and its interfaces, and the separation of the interfaces in the profile module._
 
 >> **Authentication:**
