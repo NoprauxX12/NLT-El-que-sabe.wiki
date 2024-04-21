@@ -4,7 +4,8 @@
 
 
 > ## 1.2. Component Diagram
->> ![Component Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/0e72d094-1f4c-4286-8ccb-0e3c75d6fab6)
+>> ![Components Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/ac999fea-6067-43e6-a7b2-6768b9bd3ea6)
+
 
 >> **Authentication:**
 >>> The authentication module exposes the sign up and login interfaces, which are needed by the rest of modules to be accessible in the app.
