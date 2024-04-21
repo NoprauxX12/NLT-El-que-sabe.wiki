@@ -1,6 +1,6 @@
 # 1. Architecture & Data
 > ## 1.1. Deployment Diagram
->> ![Deployment Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/3c780230-e39a-4578-8a08-dac2f808f119)
+>> ![Deployment Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/4ed1c73e-a92e-451d-9afd-36844ea2cdce)
 
 
 > ## 1.2. Component Diagram
