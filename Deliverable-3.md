@@ -7,15 +7,15 @@
 >> ![Component Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/0e72d094-1f4c-4286-8ccb-0e3c75d6fab6)
 
 >> **Authentication:**
->>>
+>>> The authentication module exposes the sign up and login interfaces, which are needed by the rest of modules to be accessible in the app.
 >> **Profile:**
->>>
+>>> The profile module exposes the interfaces that are in charge of the changes in the user profile, such as adding the RUT, important information or previous works, only if the user is a freelancer, or just editting personal information, which is accessible by both client and freelancer users.
 >> **Search Engine:**
->>>
+>>> The search engine module exposes the interfaces that allows a user of type client to search freelancers through different searches: by service (profession), rating or city.
 >> **Chat:**
->>>
+>>> The chat module exposes those interfaces in charge of stablishing any contact between a client and a freelancer, weather the freelancer sends a price quote to a client post, or a client sends a job request to a freelancer.
 >> **Job Offers:**
->>>
+>>> The job offers module exposes the interfaces that allows a user of type client to create posts of their needs (that will be visible for the freelancers in the app), by title, description and photo, and also the ability to edit them.
 
 
 > ## 1.3. Data Model
