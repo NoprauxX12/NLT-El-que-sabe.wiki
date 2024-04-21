@@ -1,11 +1,11 @@
 # 1. Architecture & Data
 > ## 1.1. Deployment Diagram
 >> ![Deployment Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/4ed1c73e-a92e-451d-9afd-36844ea2cdce)
-
+>> _**Changes to the diagram:** Now the http protocol is no represented as a node, and the app elements are congruent with those specified in the components diagram._
 
 > ## 1.2. Component Diagram
 >> ![Components Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/ac999fea-6067-43e6-a7b2-6768b9bd3ea6)
-
+>> _**Changes to the diagram:** The main changes made to the diagram were the change of the name of the Job Offers module and its interfaces, and the separation of the interfaces in the profile module._
 
 >> **Authentication:**
 >>> The authentication module exposes the sign up and login interfaces, which are needed by the rest of modules to be accessible in the app.
