@@ -38,4 +38,4 @@
 
 
 # 3. Video
-> https://youtu.be/ouUZt0LhxXc
+> [Sprint #3 - NLT](https://youtu.be/ouUZt0LhxXc)
