@@ -31,13 +31,10 @@
 
 # 2. Corporate Image
 > **Logo**
->>
+>> ![El Que Sabe](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/119500225/4de93862-1655-43da-9797-ad4820d59390)
 
 > **Slogan**
->>
-
-> **Screens of the application**
->> 
+>> ![Captura de pantalla 2024-04-11 115015](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/145168362/ee69f2ef-9b66-4470-afca-b6fe206e91f3)
 
 
 # 3. Video
