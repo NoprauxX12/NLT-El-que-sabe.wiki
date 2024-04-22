@@ -25,6 +25,8 @@
 
 
 > ## 1.3. Data Model
+![El Que Sabe](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/119500225/98585a88-7c72-4670-9559-b7cc31a26332)
+
 >> 
 
 # 2. Corporate Image
