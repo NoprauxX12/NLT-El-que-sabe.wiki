@@ -225,4 +225,4 @@
 >> ## 3.6 Design constraints
 >>> The sign-up form must inform the user, within the terms and conditions of the application, that their data will be protected in accordance with Law 1581 of 2012.
 > # 4. Video
-> [El Que Sabe - Video Presentation](https://youtu.be/Gr4o3sNVqbc)
+> [Sprint #1 - NLT](https://youtu.be/Gr4o3sNVqbc)
