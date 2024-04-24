@@ -230,11 +230,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I was fixing some details about the editable profile.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to start thinking in the data analytics inside the app.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> I did not know how to save and load a PDF file in the views.
 
 >## W10 - 13.04.2024
 >> **Juan Sebastián Lizcano Urrea**
@@ -255,11 +255,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I finished the corrections for the freelancer editable profile and thought about the data analytics.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to start developing the full functionality of the data analytics.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> Did not know how to do it.
 
 >## W11 - 20.04.2024
 >> **Juan Sebastián Lizcano Urrea**
@@ -280,8 +280,8 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I started looking up for information about progressive profiling for the data analytics of our bussiness.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to continue the development of the function in the views.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> Since our data analytics clients are not actually using the app, thinking about how to show the information has been a little bit complex.
