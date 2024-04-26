@@ -290,7 +290,7 @@ A weekly space in a short team meeting to answer individually:
 >> * **Did you encounter any obstacles along the way?**
 >>> Since our data analytics clients are not actually using the app, thinking about how to show the information has been a little bit complex.
 
->#W12 - 27.04.2024
+>## W12 - 27.04.2024
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
 >>> the last week i have desinged and implemented someting that i have called the estimates proces whitch it's like what we are used to do in colombia before to make a bussines to estimate how much is what we want and the relation between price and what is it offering.
