@@ -159,6 +159,17 @@ A weekly space in a short team meeting to answer individually:
 >>> I did not understand very well the HTTP methods and how to use them within the system.
 
 >## W7 - 16.03.2024
+
+
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> I finished with the Post page. Logic and design for it.
@@ -167,13 +178,6 @@ A weekly space in a short team meeting to answer individually:
 >>* **Did you encounter any obstacles along the way?**
 >>> I have no issue in the Page by now.
 
->> **Santiago Acevedo Urrego**
->> * **What did you do the last week?**
->>>  
->> * **What are you going to do this week?**
->>> 
->>* **Did you encounter any obstacles along the way?**
->>> 
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
@@ -222,11 +226,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>>  i have done the desing of the new siderBar of the page to add new funtionalities and screens through it and iam investigatin how to create sychronous comunication to build the chat. 
 >> * **What are you going to do this week?**
->>> 
->> * **Did you encounter any obstacles along the way?**
->>> 
+>>> i am gona implement our new siderBar and add it's funtionality, also i'm gonna start to desing the chat. 
+>>* **Did you encounter any obstacles along the way?**
+>>> reach sychronous comunication is maybe hard, but i'm gonna investigate how to do that.
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
@@ -247,11 +251,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>> i found a library to implement sychronous comunication it's called socket.io for our chat, also i have implemented the new navBar succesfully and, i started to desing the chatScreen.
 >> * **What are you going to do this week?**
->>> 
+>>> i'm gonna keep investigating socket.io and desingning our chat screen.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> anyone for now.
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
@@ -272,11 +276,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>> the last week i have finished the implementation of chat screen and i started thinking abpout the dealing process.
 >> * **What are you going to do this week?**
->>> 
+>>> this week i'm gonna desing the dealing process and previous comunication between the freelancer and client before get a deal to reach it.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> some issues with notifications
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
@@ -285,3 +289,26 @@ A weekly space in a short team meeting to answer individually:
 >>> I am going to continue the development of the function in the views.
 >> * **Did you encounter any obstacles along the way?**
 >>> Since our data analytics clients are not actually using the app, thinking about how to show the information has been a little bit complex.
+
+>#W12 - 27.04.2024
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> the last week i have desinged and implemented someting that i have called the estimates proces whitch it's like what we are used to do in colombia before to make a bussines to estimate how much is what we want and the relation between price and what is it offering.
+>> * **What are you going to do this week?**
+>>> the next week i'm gonna end the implementation of the estimates process and it's cponexion with dealing, to build a contract.
+>> * **Did you encounter any obstacles along the way?**
+>>> some issues with notifications.
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
