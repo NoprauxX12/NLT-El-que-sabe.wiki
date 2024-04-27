@@ -218,11 +218,11 @@ A weekly space in a short team meeting to answer individually:
 >## W9 - 6.04.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I Finished working in the log in page and lefted it functional
 >> * **What are you going to do this week?**
->>> 
+>>> I will start working in the freelancers rating system
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> I had some difficulties using the AuthContext but finally I solved them
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
@@ -243,11 +243,11 @@ A weekly space in a short team meeting to answer individually:
 >## W10 - 13.04.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> This week I started working in the CSS part of the rating system
 >> * **What are you going to do this week?**
->>> 
+>>> I will finish the functionality of the hover for the rating system, in way that I can get the quantity of stars for each freelancer
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> Not really, I am working with the hover that is like the most complicated part but is not a remarcable obstacle in this moment
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
@@ -268,11 +268,11 @@ A weekly space in a short team meeting to answer individually:
 >## W11 - 20.04.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I worked in the construction of the rating system
 >> * **What are you going to do this week?**
->>> 
+>>> Now that I have the design of how it looks, I will start working in the functionality for connecting it to the database
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> In this moment I am waiting for the implementation of contracts for getting the rating system into the platform
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
@@ -307,8 +307,8 @@ A weekly space in a short team meeting to answer individually:
 >>> 
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> Finally I finished with the functionality of the rating system.
 >> * **What are you going to do this week?**
->>> 
+>>> I will start working in the reviews pages, for letting the costumers the confiability of owr platform
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> In this moment I have no obstacle
