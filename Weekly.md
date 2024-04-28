@@ -291,20 +291,6 @@ A weekly space in a short team meeting to answer individually:
 >>> Since our data analytics clients are not actually using the app, thinking about how to show the information has been a little bit complex.
 
 >## W12 - 27.04.2024
->> **Santiago Acevedo Urrego**
->> * **What did you do the last week?**
->>> the last week i have desinged and implemented someting that i have called the estimates proces whitch it's like what we are used to do in colombia before to make a bussines to estimate how much is what we want and the relation between price and what is it offering.
->> * **What are you going to do this week?**
->>> the next week i'm gonna end the implementation of the estimates process and it's cponexion with dealing, to build a contract.
->> * **Did you encounter any obstacles along the way?**
->>> some issues with notifications.
->> **Juan José Restrepo Higuita**
->> * **What did you do the last week?**
->>> 
->> * **What are you going to do this week?**
->>> 
->> * **Did you encounter any obstacles along the way?**
->>> 
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> Finally I finished with the functionality of the rating system.
@@ -312,3 +298,19 @@ A weekly space in a short team meeting to answer individually:
 >>> I will start working in the reviews pages, for letting the costumers the confiability of owr platform
 >> * **Did you encounter any obstacles along the way?**
 >>> In this moment I have no obstacle
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> the last week i have desinged and implemented someting that i have called the estimates proces whitch it's like what we are used to do in colombia before to make a bussines to estimate how much is what we want and the relation between price and what is it offering.
+>> * **What are you going to do this week?**
+>>> the next week i'm gonna end the implementation of the estimates process and it's cponexion with dealing, to build a contract.
+>> * **Did you encounter any obstacles along the way?**
+>>> some issues with notifications.
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
