@@ -309,8 +309,8 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I made the progressive profiling function, that in the backend generates two bar graphs of the most used tools during work and most preferred brands for those tools.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to think the implementation of those graphs in the view of the app.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> I could not generate the graphs because I had some troubles with the libraries.
