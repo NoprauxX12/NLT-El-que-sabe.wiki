@@ -26,10 +26,10 @@ A monthly space in a short team meeting to answer as a team:
 
 # Sprint 3
 > **What should we continue doing (best practices)?**
->> 
+>> Keep developing individually the functions assigned to each member of the team, allowing to the members to learn anything is required to make them function. In addition, exploring new things has been a good practice to implement new features to the app in a creative way.
 
 > **What should we start doing (process improvements)?**
->> 
+>> We should start developing from the beginning to the end of the sprint, not only at the end. Also, maybe we should start looking up for information about migrations for the changes applied to the database.
 
 > **What should we stop doing (process problems and bottlenecks)?**
->> 
+>> We should stop working so disaggregated and without asking for help if is needed at some point.
