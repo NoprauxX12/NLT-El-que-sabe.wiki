@@ -314,3 +314,81 @@ A weekly space in a short team meeting to answer individually:
 >>> I am going to think the implementation of those graphs in the view of the app.
 >> * **Did you encounter any obstacles along the way?**
 >>> I could not generate the graphs because I had some troubles with the libraries.
+
+
+# Sprint 4
+
+>## W13 - 4.05.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>>
+
+>## W14 - 11.05.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>>
+
+>## W14 - 15.05.2024
+>> **Juan Sebastián Lizcano Urrea**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Santiago Acevedo Urrego**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>> 
+
+>> **Juan José Restrepo Higuita**
+>> * **What did you do the last week?**
+>>> 
+>> * **What are you going to do this week?**
+>>> 
+>> * **Did you encounter any obstacles along the way?**
+>>>
