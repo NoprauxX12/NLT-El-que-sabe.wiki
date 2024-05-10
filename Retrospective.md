@@ -33,3 +33,13 @@ A monthly space in a short team meeting to answer as a team:
 
 > **What should we stop doing (process problems and bottlenecks)?**
 >> We should stop working so disaggregated and without asking for help if is needed at some point.
+
+# Sprint 4
+> **What should we continue doing (best practices)?**
+>> 
+
+> **What should we start doing (process improvements)?**
+>> 
+
+> **What should we stop doing (process problems and bottlenecks)?**
+>> 
