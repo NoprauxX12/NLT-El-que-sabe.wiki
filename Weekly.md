@@ -368,7 +368,7 @@ A weekly space in a short team meeting to answer individually:
 >> * **Did you encounter any obstacles along the way?**
 >>>
 
->## W14 - 15.05.2024
+>## W15 - 15.05.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
 >>> 
