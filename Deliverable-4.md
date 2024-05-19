@@ -34,7 +34,7 @@
 # 4. Usability Analysis
 >> | Comment / Observation      | Possible improvement action       | Improvement implementation (Yes / No) |
 >> |----------------------------|-----------------------------------|---------------------------------------|
->> |                            |                                   |                                       |
+>> |  In post view the user told us that it is not enought clear the action which that form trigger into the app cause its title wasn't clear to someoune who doesn't know about its funcionality  |  We can add a mini tutorial which help people to know how it works.   |    not                                   |
 >> |                            |                                   |                                       |
 >> |                            |                                   |                                       |
 >> |                            |                                   |                                       |
