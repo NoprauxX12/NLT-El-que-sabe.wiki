@@ -321,11 +321,11 @@ A weekly space in a short team meeting to answer individually:
 >## W13 - 4.05.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I finish with the Css of the rating system
 >> * **What are you going to do this week?**
->>> 
+>>> I will start working on the average ranking system, so that with the clientScore to give more confidence to people
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> I just needed to work in some issues with the consult of the database. 
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
@@ -346,11 +346,11 @@ A weekly space in a short team meeting to answer individually:
 >## W14 - 11.05.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I finished with the average rating system, and is already implemented in the app.
 >> * **What are you going to do this week?**
->>> 
+>>> I will finish with some styles of the css of the rating system.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> I didn't have any issues with my work.
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
@@ -371,11 +371,11 @@ A weekly space in a short team meeting to answer individually:
 >## W15 - 15.05.2024
 >> **Juan Sebastián Lizcano Urrea**
 >> * **What did you do the last week?**
->>> 
+>>> I already complete the full functionality of the rating system
 >> * **What are you going to do this week?**
->>> 
+>>> I will start testing all functionalities while helping the group with de deployment of the app
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> I have no issues this week.
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
