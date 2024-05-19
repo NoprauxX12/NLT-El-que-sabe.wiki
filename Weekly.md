@@ -329,11 +329,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>> The last week i have implemented the estimates and start desinging the hiring proces.
 >> * **What are you going to do this week?**
->>> 
+>>> This week i will improve the chat and estimates desing and implement a notification system.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> i need to learn more about sockets.
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
@@ -354,11 +354,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>> The last week i implemented the notification process, and chaged the estimates structure to change its state untill become it into a contract
 >> * **What are you going to do this week?**
->>> 
+>>> i'm going to implement the entre proces of hiring, with the fow i had desinged before.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> none
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
@@ -379,11 +379,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Santiago Acevedo Urrego**
 >> * **What did you do the last week?**
->>> 
+>>> The last week i implemented the entire hiring system and i adapted the notification system to the prosess.
 >> * **What are you going to do this week?**
->>> 
+>>> I'm gonna test the web app and make the deployment.
 >> * **Did you encounter any obstacles along the way?**
->>> 
+>>> I don't know how to work with sql services into the cloud
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
