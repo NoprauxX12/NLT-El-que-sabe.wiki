@@ -42,5 +42,6 @@
 
 
 # 5. Future Work
+>> For the future we want to expand towards mobile functionality transforming our webside towards a new phone aplication, make the administrator profile for verifying the information of freelancer and controlling the analytics and improve chat encryptation.
 
 # 6. Video
