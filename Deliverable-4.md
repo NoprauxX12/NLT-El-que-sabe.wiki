@@ -26,7 +26,8 @@
 >> ![Deployment Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/4ed1c73e-a92e-451d-9afd-36844ea2cdce)
 
 ## 3.2 Implementation View
->> ![Components Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/ac999fea-6067-43e6-a7b2-6768b9bd3ea6)
+>> ![Components Diagram](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/edc2c7b7-88c2-4ee5-b5a3-3626ff42fbc3)
+
 
 ## 3.3 Data Model
 >> ![El Que Sabe](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/119500225/98585a88-7c72-4670-9559-b7cc31a26332)
