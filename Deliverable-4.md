@@ -38,8 +38,7 @@
 >> |  In post view the user told us that it is not enought clear the action which that form trigger into the app cause its title wasn't clear to someone who doesn't know about its funcionality.  |  We can add a mini tutorial which help people to know how it works.   |    not                                   |
 >> | When you send an estimate to the freelancer like a client our user told us that we should include an alert to informate to the user that this freelancer is going to comunicate with him after that.  | Add the alert he suggested. | yes |
 >> | In freelancer's profile when we show the average rating the freelancer had, our user suggested to show how many reviews each freelancer has to know how many people he had worked to. | Add that information to freelancer's profile. | not |
->> |                            |                                   |                                       |
->> |                            |                                   |                                       |
+>> | The user told us that in first time you are going to do an estimate it is not clear how it works for somebody who doesn't know it before. | We can add a mini tutorial which help people to know how it works. | not |
 
 
 # 5. Future Work
