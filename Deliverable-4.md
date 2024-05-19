@@ -36,7 +36,7 @@
 >> | Comment / Observation      | Possible improvement action       | Improvement implementation (Yes / No) |
 >> |----------------------------|-----------------------------------|---------------------------------------|
 >> |  In post view the user told us that it is not enought clear the action which that form trigger into the app cause its title wasn't clear to someone who doesn't know about its funcionality  |  We can add a mini tutorial which help people to know how it works.   |    not                                   |
->> |                            |                                   |                                       |
+>> | When you send an estimate to the freelancer like a client our user told us thaht we should include an alert to informate to the user that this freelancer is going to comunicate with his after that  | Add the aler he suggested | yes |
 >> |                            |                                   |                                       |
 >> |                            |                                   |                                       |
 >> |                            |                                   |                                       |
