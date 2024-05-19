@@ -32,6 +32,14 @@
 >> ![El Que Sabe](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/119500225/98585a88-7c72-4670-9559-b7cc31a26332)
 
 # 4. Usability Analysis
+>> | Comment / Observation      | Possible improvement action       | Improvement implementation (Yes / No) |
+>> |----------------------------|-----------------------------------|---------------------------------------|
+>> |                            |                                   |                                       |
+>> |                            |                                   |                                       |
+>> |                            |                                   |                                       |
+>> |                            |                                   |                                       |
+>> |                            |                                   |                                       |
+
 
 # 5. Future Work
 
