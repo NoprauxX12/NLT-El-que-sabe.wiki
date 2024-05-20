@@ -337,11 +337,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I made the corrections for the analytics feature, and could generate the graphs based on the data collected in the views.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to make some changes to the profiles.
 >> * **Did you encounter any obstacles along the way?**
->>>
+>>> No.
 
 >## W14 - 11.05.2024
 >> **Juan Sebastián Lizcano Urrea**
@@ -362,11 +362,11 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I made a few visual changes to the profiles and started implemented the files uploading for RUT, EPS and CV.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to start developing the portfolio feature for the freelancers profile.
 >> * **Did you encounter any obstacles along the way?**
->>>
+>>> I had some trouble in the file uploading with Express, so I had to learn new things about Multer.
 
 >## W15 - 15.05.2024
 >> **Juan Sebastián Lizcano Urrea**
@@ -387,8 +387,8 @@ A weekly space in a short team meeting to answer individually:
 
 >> **Juan José Restrepo Higuita**
 >> * **What did you do the last week?**
->>> 
+>>> I finished the profile edition with all the new changes to the file management.
 >> * **What are you going to do this week?**
->>> 
+>>> I am going to finish the portfolio feature.
 >> * **Did you encounter any obstacles along the way?**
->>>
+>>> No.
