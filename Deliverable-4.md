@@ -20,7 +20,8 @@
 | FR17 - Freelancer Rating and Reviews | The system shall provide the user of type client with the ability to rate in a scale from 1 to 5 the work of a hired freelancer, and also leave a review.                                             | Yes                |
 
 # 2. Infographic
->> ![El Que Sabe - Infographic](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/6efd7df0-3a47-4974-87b2-e3a8775bd354)
+>> ![El Que Sabe - Infographic](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/995923c2-9652-4632-a646-3bc57b2c4ec2)
+
 
 # 3. System Design
 ## 3.1 Deployment View
