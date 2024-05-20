@@ -36,10 +36,10 @@ A monthly space in a short team meeting to answer as a team:
 
 # Sprint 4
 > **What should we continue doing (best practices)?**
->> 
+>> We should continue helping each other with specific things that maybe we do not know, and keep testing in group.
 
 > **What should we start doing (process improvements)?**
->> 
+>> We should start looking up for feedback and try to make the corrections based on the suggestions.
 
 > **What should we stop doing (process problems and bottlenecks)?**
->> 
+>> We should stop assuming that the others know what is needed or what is not, and start communicating better.
