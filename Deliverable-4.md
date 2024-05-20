@@ -20,6 +20,7 @@
 | FR17 - Freelancer Rating and Reviews | The system shall provide the user of type client with the ability to rate in a scale from 1 to 5 the work of a hired freelancer, and also leave a review.                                             | Yes                |
 
 # 2. Infographic
+>> ![El Que Sabe - Infographic](https://github.com/NoprauxX12/NLT-El-que-sabe/assets/157763552/6efd7df0-3a47-4974-87b2-e3a8775bd354)
 
 # 3. System Design
 ## 3.1 Deployment View
@@ -35,13 +36,15 @@
 # 4. Usability Analysis
 >> | Comment / Observation      | Possible improvement action       | Improvement implementation (Yes / No) |
 >> |----------------------------|-----------------------------------|---------------------------------------|
->> |  In post view the user told us that it is not enought clear the action which that form trigger into the app cause its title wasn't clear to someone who doesn't know about its funcionality.  |  We can add a mini tutorial which help people to know how it works.   |    not                                   |
->> | When you send an estimate to the freelancer like a client our user told us that we should include an alert to informate to the user that this freelancer is going to comunicate with him after that.  | Add the alert he suggested. | yes |
->> | In freelancer's profile when we show the average rating the freelancer had, our user suggested to show how many reviews each freelancer had to know how many people he had worked to. | Add that information to freelancer's profile. | not |
->> | The user told us that in first time you are going to do an estimate it is not clear how it works for somebody who doesn't know it before. | We can add a mini tutorial which help people to know how it works. | not |
+>> |  In post view the user told us that it is not enought clear the action which that form trigger into the app cause its title wasn't clear to someone who doesn't know about its funcionality.  |  We can add a mini tutorial which help people to know how it works.   |    No                                   |
+>> | When you send an estimate to the freelancer like a client our user told us that we should include an alert to informate to the user that this freelancer is going to comunicate with him after that.  | Add the alert he suggested. | Yes |
+>> | In freelancer's profile when we show the average rating the freelancer had, our user suggested to show how many reviews each freelancer had to know how many people he had worked to. | Add that information to freelancer's profile. | No |
+>> | The user told us that in first time you are going to do an estimate it is not clear how it works for somebody who doesn't know it before. | We can add a mini tutorial which help people to know how it works. | No |
 
 
 # 5. Future Work
 >> For the future we want to expand towards mobile functionality transforming our webside towards a new phone aplication, make the administrator profile for verifying the information of freelancer and controlling the analytics and improve chat encryptation.
 
 # 6. Video
+
+>> 
